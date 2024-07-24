@@ -69,6 +69,7 @@ group :test do
 end
 
 gem "devise", "~> 4.9"
+gem 'devise-i18n'
 
 # Bootstrap and dependencies
 gem 'bootstrap', '~> 5.3.3'

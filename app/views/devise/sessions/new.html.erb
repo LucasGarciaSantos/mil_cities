@@ -1,9 +1,5 @@
-<h2>Log in</h2>
+<h2><%= t('.sign_in') %></h2>
 
-<div class="card w-75 mb-3 shadow-lg">
-  <div class="card-body">
-    
-    
 <%= form_for(resource, as: resource_name, url: session_path(resource_name)) do |f| %>
   <div class="field">
     <%= f.label :email %><br />
@@ -23,12 +19,8 @@
   <% end %>
 
   <div class="actions">
-    <%= f.submit "Log in" %>
+    <%= f.submit t('.sign_in') %>
   </div>
 <% end %>
 
 <%= render "devise/shared/links" %>
-
-<a href="#" class="btn btn-primary">Button</a>
-  </div>
-</div>
