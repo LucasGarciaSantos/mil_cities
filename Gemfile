@@ -69,3 +69,7 @@ group :test do
 end
 
 gem "devise", "~> 4.9"
+
+# Bootstrap and dependencies
+gem 'bootstrap', '~> 5.3.3'
+gem 'dartsass-sprockets'
