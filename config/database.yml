@@ -14,7 +14,7 @@ development:
   database: mil_cities_development
   username: postgres
   password: mil_cities_development
-  host: 172.17.0.3
+  host: 172.17.0.2
 
 # Warning: The database defined as "test" will be erased and
 # re-generated from your development database when you run "rake".

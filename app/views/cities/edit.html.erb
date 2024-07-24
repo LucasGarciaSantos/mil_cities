@@ -1,0 +1,10 @@
+Editar - Cidade: <%= @city.name %>
+
+<br />
+
+<%= bootstrap_form_for(@city) do |f| %>
+  <%= f.text_field :name, label: "Nome" %>
+  <%= f.text_field :image, label: "Link da imagem"%>
+  <%= f.text_field :description, label: "Descrição" %>
+  <%= f.submit "Salvar" %>
+<% end %>

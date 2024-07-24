@@ -74,3 +74,5 @@ gem 'devise-i18n'
 # Bootstrap and dependencies
 gem 'bootstrap', '~> 5.3.3'
 gem 'dartsass-sprockets'
+gem "bootstrap_form", "~> 5.4"
+
