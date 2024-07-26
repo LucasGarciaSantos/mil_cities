@@ -75,4 +75,6 @@ gem 'devise-i18n'
 gem 'bootstrap', '~> 5.3.3'
 gem 'dartsass-sprockets'
 gem "bootstrap_form", "~> 5.4"
+gem 'jquery-rails'
+gem 'popper_js', '~> 2.11.8'
 
