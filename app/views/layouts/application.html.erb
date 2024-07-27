@@ -23,26 +23,28 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarNavDropdown">
           <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <%= link_to 'Cidades', cities_path, class: "nav-link" %>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Usuário: <%= current_user.email if current_user %></a>
-            </li>
-            <li class="nav-item dropdown">
+
+            <li class="nav-item dropdown p-0">
               <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                Idiomas
+                <%= image_tag(country_flag) %>
               </a>
               <ul class="dropdown-menu">
                 <li><a class="dropdown-item" href="#"></a></li>
-                <li><a class="dropdown-item" href="#">Português</a></li>
-                <li><a class="dropdown-item" href="#">English</a></li>
-                <li><a class="dropdown-item" href="#">Español</a></li>
+                <li><%= link_to image_tag("brazil.png") + "Portugês", cities_path(locale: 'pt-BR'), class: "dropdown-item"%></li>
+                <li><%= link_to image_tag("spain.png") + 'Español', cities_path(locale: 'es'), class: "dropdown-item"%></li>
+                <li><%= link_to image_tag("usa.png") + 'English', cities_path(locale: 'en'), class: "dropdown-item"%></li>
+                <li><%= link_to image_tag("france.png") + 'Français', cities_path(locale: 'fr'), class: "dropdown-item"%></li>
               </ul>
             </li>
+
+            <li class="nav-item">
+              <%= link_to t(:cities), cities_path, class: "nav-link" %>
+            </li>
+
             <li class="nav-item me-auto">
               <%= link_to 'Logout', destroy_user_session_path, class: "nav-link", data: {turbo_method: :delete, turbo_confirm: 'Deseja sair?'} %>
             </li>
+
           </ul>
         </div>
       </div>

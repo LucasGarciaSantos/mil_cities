@@ -9,4 +9,13 @@ module ApplicationHelper
     end
   end
 
+  def country_flag
+    case I18n.locale.to_s
+      when "pt-BR" then "brazil.png"
+      when "fr" then "france.png"
+      when "es" then "spain.png"
+      when "en" then "usa.png"
+    end
+  end
+
 end
