@@ -10,7 +10,12 @@ class CitiesController < ApplicationController
 
   def update
     @city = City.find(params[:id])
-    @city.update(city_params)
+    if @city.update(city_params)
+      flash[:notice] = "#{@city.name} - Cadastro atualizado com sucesso."
+    else
+      flash[:error] = "Não foi possível atualizar o cadastro."
+    end
+    redirect_to "#{params[locale]}/cities"
   end
 
   private

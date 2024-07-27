@@ -17,14 +17,14 @@
     
     <nav class="navbar navbar-expand-lg bg-body-secondary">
       <div class="container-fluid">
-        <a class="navbar-brand" href="#">MIL Cities</a>
+        <a class="navbar-brand" href="#"> <%= t(:mil_cities) %> </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarNavDropdown">
           <ul class="navbar-nav ms-auto">
 
-            <li class="nav-item dropdown p-0">
+            <li class="nav-item dropdown mt-n1">
               <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                 <%= image_tag(country_flag) %>
               </a>
@@ -40,9 +40,17 @@
             <li class="nav-item">
               <%= link_to t(:cities), cities_path, class: "nav-link" %>
             </li>
+            
+            <li class="nav-item">
+              <%= link_to t(:libraries), libraries_path, class: "nav-link" %>
+            </li>
 
             <li class="nav-item me-auto">
-              <%= link_to 'Logout', destroy_user_session_path, class: "nav-link", data: {turbo_method: :delete, turbo_confirm: 'Deseja sair?'} %>
+              <% if user_signed_in? %>
+                <%= link_to 'Logout', destroy_user_session_path, class: "nav-link", data: {turbo_method: :delete, turbo_confirm: 'Deseja sair?'} %>
+              <% else %>
+                <%= link_to 'Login', new_user_session_path, class: "nav-link" %>
+              <% end %>
             </li>
 
           </ul>

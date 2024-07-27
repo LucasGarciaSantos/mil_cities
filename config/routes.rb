@@ -1,9 +1,10 @@
 Rails.application.routes.draw do
-  root "menu#index"
+  root "cities#index"
   
   scope "(:locale)", locale: /en|pt-BR|es|fr/ do
     devise_for :users
     resources :cities
+    resources :libraries
   end
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
