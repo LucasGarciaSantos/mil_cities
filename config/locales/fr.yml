@@ -1,4 +1,5 @@
 fr:
+  city: Ville
   cities: Villes
   contact: Contact
   languages: Langues
@@ -7,3 +8,4 @@ fr:
   library: Bibliothèque
   libraries: Bibliothèques
   register: Registre
+  want_leave: Voulez-vous partir ?

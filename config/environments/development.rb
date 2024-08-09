@@ -80,8 +80,8 @@ Rails.application.configure do
   config.action_mailer.smtp_settings = {
     address:         'smtp.gmail.com',
     port:            587,
-    user_name:       '',
-    password:        '',
+    user_name:       'santos.lucasgarcia@gmail.com',
+    password:        'dcxq uqlo eday vlnp',
     authentication:  'plain',
     enable_starttls: true,
     open_timeout:    5,

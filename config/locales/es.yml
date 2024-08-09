@@ -8,3 +8,4 @@ es:
   library: Biblioteca
   libraries: Bibliotecas
   register: Registrar
+  want_leave: ¿Quieres irte?
