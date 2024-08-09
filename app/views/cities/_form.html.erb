@@ -1,0 +1,8 @@
+<div class="p-3">
+  <%= bootstrap_form_for(@city) do |f| %>
+    <%= f.text_field :name, label: "Nome" %>
+    <%= f.text_field :image, label: "Link da imagem"%>
+    <%= f.text_area :description, label: "Descrição", style: "height: 200px" %>
+    <%= f.submit "Salvar", class: "btn btn-primary" %>
+  <% end %>
+</div>

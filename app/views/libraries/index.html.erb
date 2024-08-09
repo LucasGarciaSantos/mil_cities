@@ -1,1 +1,31 @@
-INDEX library
+<div>
+  <p class="fs-2 text-center"><%= t(:libraries) %></p>
+</div>
+
+<div class="d-grid gap-2 d-md-flex justify-content-md-end ps-3 pe-3">
+  <%= link_to "#{t(:register)} #{t(:library)}", new_library_path(), :class => "btn btn-primary me-md-3" %>
+</div>
+
+<div class="row row-cols-1 row-cols-md-3 g-4">
+  <% @libraries.each do |library|%>
+    <div class="col">
+      <div class="card shadow-lg h-100 m-3">
+    
+        <img src="<%= library.image %>" class="card-img-top" alt="...">
+
+        <div class="card-body">
+          <h5 class="card-title"><%= library.name %></h5>
+          <p class="card-text"><%= library.description %></p>
+        </div>
+    
+        <div class="d-grid">
+          <% if user_signed_in? %>
+            <%= link_to 'Detalhes', library_path(library), :class => "btn btn-primary m-3" %>
+            <%= link_to 'Editar', edit_library_path(library), :class => "btn btn-primary m-3" %>
+          <% end %>
+        </div>
+      
+      </div>
+    </div>
+  <% end %>
+</div>

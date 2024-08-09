@@ -1,8 +1,21 @@
 class CitiesController < ApplicationController
 
   def index
-    @cities = City.all
+    @cities = City.all.order(:id)
   end 
+
+  def new
+    @city = City.new
+  end
+
+  def create
+    if City.create(city_params)
+      flash[:notice] = "Cadastro realizado com sucesso."
+    else
+      flash[:error] = "Não foi possível realizar o cadastro."
+    end
+    redirect_to "#{params[locale]}/cities"
+  end
 
   def edit
     @city = City.find(params[:id])

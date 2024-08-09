@@ -229,9 +229,10 @@ pt-BR:
   cities: Cidades
   city: Cidade
   contact: Contato
-  languages: Idiomas
-  mil_alliance_description: "A iniciativa \"Cidades com Alfabetização Midiática e Informacional\" (Cidades MIL) foi concebida por ocasião da Semana Global de Alfabetização Midiática e Informacional (MIL) 2018, que foi celebrada sob o tema \"Cidades MIL: Vozes, Poder e Agentes de Mudança\". A Estrutura Global para Cidades da AMI foi deliberada e depois adotada por mais de 300 participantes na Conferência Especial da Semana Global da AMI de 2018 em Kaunas, Lituânia. O diálogo sobre como se tornar uma \"Cidade da AMI\" está sendo iniciado com diversas cidades."
-  mil_cities: Cidades MIL
   edit: Editar
+  languages: Idiomas
   library: Biblioteca
   libraries: Bibliotecas
+  mil_alliance_description: "A iniciativa \"Cidades com Alfabetização Midiática e Informacional\" (Cidades MIL) foi concebida por ocasião da Semana Global de Alfabetização Midiática e Informacional (MIL) 2018, que foi celebrada sob o tema \"Cidades MIL: Vozes, Poder e Agentes de Mudança\". A Estrutura Global para Cidades da AMI foi deliberada e depois adotada por mais de 300 participantes na Conferência Especial da Semana Global da AMI de 2018 em Kaunas, Lituânia. O diálogo sobre como se tornar uma \"Cidade da AMI\" está sendo iniciado com diversas cidades."
+  mil_cities: Cidades MIL
+  register: Cadastrar
