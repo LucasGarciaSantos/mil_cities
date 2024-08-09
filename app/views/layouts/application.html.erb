@@ -47,7 +47,7 @@
 
             <li class="nav-item me-auto">
               <% if user_signed_in? %>
-                <%= link_to "Logout (#{current_user.name})", destroy_user_session_path, class: "nav-link", data: {turbo_method: :delete, turbo_confirm: "#{t(:want_leave)}"} %>
+                <%= link_to "Logout (#{current_user.email})", destroy_user_session_path, class: "nav-link", data: {turbo_method: :delete, turbo_confirm: "#{t(:want_leave)}"} %>
               <% else %>
                 <%= link_to 'Login', new_user_session_path, class: "nav-link" %>
               <% end %>
