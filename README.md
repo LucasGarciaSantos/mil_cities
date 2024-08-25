@@ -29,7 +29,21 @@ docker compose up
 ```
 After that we can acess the application using the URL ```http://localhost:3000```
 
-## Second option - Instalation without docker
+
+### Docker with Fedora in Digital Ocean
+We get the error
+```
+/usr/local/lib/ruby/3.2.0/fileutils.rb:406:in `mkdir': Permission denied @ dir_s_mkdir - /rails/tmp/cache (Errno::EACCES)
+```
+
+We tried change permissions, but did not work. Only solve the problem removing the lines below from Dockerfile
+```
+RUN useradd rails --create-home --shell /bin/bash && \
+    chown -R rails:rails db log storage tmp
+USER rails:rails
+```
+
+## Second option - Instalation without Docker
 ### This steps were executed in Digital Ocean, using a Fedora Image
 ### Install Docker and Postgres
 **Link:** https://docs.docker.com/engine/install/fedora/ \
