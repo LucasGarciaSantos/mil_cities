@@ -1,23 +1,33 @@
 # Instalation Methods
 
 ## First option - Instalation using Docker
-### We tested the DockerFile and Docker Compose using operation system Ubuntu (version 24) \
+### We tested the DockerFile and Docker Compose using operation system Ubuntu (version 24)
 
-1- docker compose up \
-This step will create two conteiners, one with our application, and other with PostgreSQL. \
+1- This step will create two conteiners, one with our application, and other with PostgreSQL.
 
-2- docker exec mil_cities-rails-1 bin/rails db:create \
-This step create the database inside the PostgreSQL container. \
+```
+docker compose up
+```
 
-After the first step, we can try acess the application using the URL http://localhost:3000 \
-But this will return some error, because we need to create the database and run migrations inside the PostgreSQL container. \
+2- This step create the database inside the PostgreSQL container.
 
-3- docker exec mil_cities-rails-1 bin/rails db:migrate \
-This step will execute the migrations \
+```
+docker exec mil_cities-rails-1 bin/rails db:create
+```
 
-4- docker compose up \
-Now we should repet the first step. \
-After that we can acess the application using the URL http://localhost:3000
+After the first step, we can try acess the application using the URL ```http://localhost:3000``` \
+But this will return some error, because we need to create the database and run migrations inside the PostgreSQL container.
+
+3- This step will execute the migrations 
+```
+docker exec mil_cities-rails-1 bin/rails db:migrate
+```
+
+4- Now we should repet the first step.
+```
+docker compose up
+```
+After that we can acess the application using the URL ```http://localhost:3000```
 
 ## Second option - Instalation without docker
 ### This steps were executed in Digital Ocean, using a Fedora Image
