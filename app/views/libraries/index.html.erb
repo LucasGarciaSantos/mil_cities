@@ -2,9 +2,11 @@
   <p class="fs-2 text-center"><%= t(:libraries) %></p>
 </div>
 
-<div class="d-grid gap-2 d-md-flex justify-content-md-end ps-3 pe-3">
-  <%= link_to "#{t(:register)} #{t(:library)}", new_library_path(), :class => "btn btn-primary me-md-3" %>
-</div>
+<% if user_signed_in? %>
+  <div class="d-grid gap-2 d-md-flex justify-content-md-end ps-3 pe-3">
+    <%= link_to "#{t(:register)} #{t(:library)}", new_library_path(), :class => "btn btn-primary me-md-3" %>
+  </div>
+<% end %>
 
 <div class="row row-cols-1 row-cols-md-3 g-4">
   <% @libraries.each do |library|%>

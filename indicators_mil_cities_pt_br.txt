@@ -1,0 +1,13 @@
+1 - Bibliotecas
+2 - Vias,  prédios,  meios de transporte  e  mobilidade
+3 - Prefeitura,  instituições  públicas  e  cidadania
+4 - Saúde Integral
+5 - Cultura, patrimônio, arte, esporte, turismo e lazer
+6 - Educação
+7 - Associações,  sindicatos,  ONGs,  projetos  socioculturais  e outros  atores  não  tradicionais
+8 - Mídias  e  comunicação
+9 - Inteligência artificial,  startups  e  canais  digitais
+10 - Segurança  cidadã
+11 - Meio ambiente  e  sustentabilidade
+12 - Jovens,  idosos,  mulheres,  LGBTQIA+, negros, indígenas, emigrantes, deficientes e outros grupos vulneráveis
+13 - Métricas de Integração

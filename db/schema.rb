@@ -10,9 +10,17 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.1].define(version: 2024_07_27_224245) do
+ActiveRecord::Schema[7.1].define(version: 2024_10_31_222639) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "plpgsql"
+
+  create_table "cidade", force: :cascade do |t|
+    t.string "nome", limit: 120
+    t.integer "uf"
+    t.integer "ibge"
+    t.point "lat_lon"
+    t.integer "cod_tom", limit: 2, default: 0, comment: "Código TOM (SEFAZ)"
+  end
 
   create_table "cities", force: :cascade do |t|
     t.string "name"
@@ -21,6 +29,23 @@ ActiveRecord::Schema[7.1].define(version: 2024_07_27_224245) do
     t.string "state"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+  end
+
+  create_table "estado", comment: "Unidades Federativas", force: :cascade do |t|
+    t.string "nome", limit: 60
+    t.string "uf", limit: 2
+    t.integer "ibge"
+    t.integer "pais"
+    t.json "ddd"
+  end
+
+  create_table "indicators", force: :cascade do |t|
+    t.integer "number"
+    t.string "name"
+    t.string "description"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["number"], name: "index_indicators_on_number", unique: true
   end
 
   create_table "libraries", force: :cascade do |t|
@@ -32,6 +57,24 @@ ActiveRecord::Schema[7.1].define(version: 2024_07_27_224245) do
     t.datetime "updated_at", null: false
     t.bigint "city_id"
     t.index ["city_id"], name: "index_libraries_on_city_id"
+  end
+
+  create_table "metrics", force: :cascade do |t|
+    t.integer "number"
+    t.string "name"
+    t.integer "indicator_number"
+    t.string "description"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["number", "indicator_number"], name: "index_metrics_on_number_and_indicator_number", unique: true
+  end
+
+  create_table "pais", comment: "Países e Nações", force: :cascade do |t|
+    t.string "nome", limit: 60
+    t.string "nome_pt", limit: 60
+    t.string "sigla", limit: 2, comment: "ISO 3166-1 Alpha2"
+    t.integer "bacen"
+    t.integer "ddi"
   end
 
   create_table "users", force: :cascade do |t|
@@ -48,4 +91,5 @@ ActiveRecord::Schema[7.1].define(version: 2024_07_27_224245) do
   end
 
   add_foreign_key "libraries", "cities"
+  add_foreign_key "metrics", "indicators", column: "indicator_number", primary_key: "number"
 end

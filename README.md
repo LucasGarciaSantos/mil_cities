@@ -69,5 +69,9 @@ rake db:migrate
 **Start application** \
 rails s -b IP_NUMBER -p 3000
 
+##Create tables: contry, state and cities (Tables are in portuguese)
+**Link:** https://github.com/chinnonsantos/sql-paises-estados-cidades/blob/master/PostgreSQL/pais.sql
+sudo docker cp ~/Downloads/pais.sql mil_cities-rails-1:/pais.sql
+sudo docker exec -it mil_cities-db-1 psql -U postgres -d mil_cities_development -f pais.sql
 
 
