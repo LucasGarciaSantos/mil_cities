@@ -7,6 +7,8 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+#13 Indicators
 Indicator.find_or_create_by!(number: 1, name: 'Prefeitura,  instituições  públicas  e  cidadania')
 Indicator.find_or_create_by!(number: 2, name: 'Vias,  prédios,  meios de transporte  e  mobilidade')
 Indicator.find_or_create_by!(number: 3, name: 'Bibliotecas')
@@ -90,46 +92,212 @@ Metric.find_or_create_by!(number: 61, indicator_number: 3, name: 'Número de acc
 Metric.find_or_create_by!(number: 62, indicator_number: 3, name: 'Número de acciones que brindan acceso a las Bibliotecas Virtuales de todos los Institutos para egresados.')
 
 #Indicator 4 - Salud pública
-63. Número y porcentaje de hospitales, clínicas, redes, laboratorios clínicos y de investigación y la industria farmacéutica, así como otras instituciones de salud de la ciudad, que tienen campañas de información de salud preventiva y ofrecen información segura sobre medicamentos y salud, incluidas campañas de vacunación.
-64. Número y porcentaje de hospitales, clínicas, redes e industria farmacéutica, así como otras instituciones de salud de la ciudad que tienen proyectos y realizan acciones de responsabilidad sanitaria y social con poblaciones vulnerables (ancianos, niños, mujeres) y necesitadas en los alrededores.
-65. Número de espacios para la práctica de deportes y actividades físicas enfocados a la salud preventiva que brinda la ciudad.
-66. Cantidad y porcentaje de espacios/proyectos para deportes y actividades físicas que la ciudad universitaria pone a disposición de forma gratuita.
-67. Cantidad y porcentaje de medicamentos que la red de salud asociada pone a disposición de la comunidad de forma gratuita.
-68. Número de startups enfocadas en promover la salud en la ciudad.
-69. Número de startups enfocadas en la alimentación saludable de la ciudad.
-70. Número y porcentaje de profesionales de la salud que tienen capacitación en MIL o en un enfoque que prioriza la salud preventiva en la ciudad.
-71. Cantidad y porcentaje de alimentos, platos y bebidas producidos o servidos en la ciudad que buscan ser diversos y mejorar la salud.
-72. Existe un programa, sistema o Inteligencia Artificial (IA) destinado a generar noticias falsas en el sector salud.
-73. Se realiza el procesamiento integrado de información de hospitales, clínicas, redes, laboratorios clínicos y de investigación y de la industria farmacéutica, así como de otras instituciones de salud vinculadas a la ciudad, sobre enfermedades y especialmente sobre epidemias y pandemias.
-74. Existe una encuesta sistemática de datos epidemiológicos de las comunidades de la ciudad.
-75. Existe un plan anticrisis para contener situaciones epidémicas y pandémicas en la ciudad.
-76. Existe un canal de comunicación unificado e integrado entre las instituciones de salud, los servicios de asistencia social y los ciudadanos que moran en la ciudad.
-77. Existe un procesamiento integrado de información proveniente de hospitales, clínicas, redes, laboratorios clínicos y de investigación y de la industria farmacéutica, así como de otras instituciones de salud vinculadas a la ciudad y las ciudades circundantes.
-78. Existe un mapa de las empresas e instituciones interesadas en realizar donaciones o acciones de responsabilidad social para hospitales, clínicas, redes, laboratorios de investigación y la industria farmacéutica, así como otras instituciones de salud vinculadas a la ciudad.
-79. Cantidad y porcentaje de Inteligencia Artificial (IA) y blockchain que se utilizan para mapear la fuente en uso y reutilización en hospitales, clínicas, redes, laboratorios de investigación y la industria farmacéutica, así como otras instituciones de salud vinculadas a la ciudad.
-80. Existe una planificación para el combate y la prevención epidemiológica en el campus y sus alrededores.
-81. Número y porcentaje de instituciones de investigación interconectadas en la ciudad y otras ciudades del país y del mundo que utilizan Inteligencia Artificial (IA).
-82. Número y porcentaje de centros de control de la contaminación del aire en las fábricas que posee la ciudad.
-83. Existen manuales y textos con guías de salud, sistemas de salud preventivos y curativos que brindan orientación sobre medidas y procedimientos para protegerse de epidemias para los profesionales de la salud, las comunidades y la población circundante a la ciudad.
-84. ¿Existe un canal de comunicación unificado e integrado entre las instituciones de salud vinculadas a la ciudad?
-85. ¿Existe un canal de comunicación unificado e integrado entre las instituciones de salud vinculadas a la ciudad y la población atendida?
-86. ¿Se realizan programas o acciones de Medicina Preventiva con la Comunidad y la población circundante?
-87. ¿Existen programas o acciones dirigidas a controlar a las personas asintomáticas en el contexto de una epidemia o pandemia?
-88. ¿Existe algún plan o estudio sobre el uso de redes neuronales aplicado al diagnóstico de enfermedades?
-89. Existen manuales y directrices, sistemas preventivos de salud mental y salud general sobre los impactos psicológicos del teletrabajo, home office, nuevas formas de trabajo y aislamiento social.
-90. ¿Existe un sistema de gestión de residuos sanitarios?
-91. ¿Existe un sistema de medición diaria del nivel de contaminación del aire?
-92. ¿Existe un plan detallado de atención integral de salud (física y psicológica) para las personas infectadas durante y después de las epidemias?
-93. ¿Se realizan encuestas de información epidemiológica y estadística entre la población y los pacientes utilizando recursos, aplicaciones y otras nuevas tecnologías de Inteligencia Artificial?
-94. ¿Cuántos juegos electrónicos y deportes se utilizan para recabar información de la población, así como para informarla?
-95. ¿Cantidad y porcentaje de personas que tienen acceso a Internet y al sistema de salud a través de la web?
-96. Cantidad y porcentaje de ciudadanos y sus asociaciones de base que participan activamente en la recopilación de datos.
-97. Cantidad de innovaciones centradas en la salud generadas por la ciudad.
-98. Número de innovaciones centradas en la salud que utilizan las nuevas tecnologías que genera la ciudad.
-99. Número y porcentaje de comités de bioética de la ciudad que analizan problemas complejos como la aprobación de vacunas y otras investigaciones en el sector salud.
-100. Existe un registro seguro que integra la historia con toda la información sociodemográfica, sanitaria y estadística de todos los ciudadanos.
-101. ¿Participa la población en el proceso de toma de decisiones sobre temas relacionados con la salud a nivel comunitario?
-102. Con respecto a la Observación general No. 14 del Comité de Derechos Económicos, Sociales y Culturales de la ONU, ¿se cumple la condición de disponibilidad? Es decir, ¿hay una cantidad suficiente de instalaciones, bienes y servicios de salud pública y centros de servicios de atención médica, así como de programas, disponibles para servir a las comunidades y barrios de la ciudad?
-103. Con respecto a la Observación general No. 14 del Comité de Derechos Económicos, Sociales y Culturales de la ONU, ¿se cumple la condición de accesibilidad? En otras palabras, ¿los establecimientos, bienes y servicios de salud garantizan el acceso sin discriminación, especialmente a los sectores más vulnerables y marginados de la población, incluyendo el acceso a la ubicación física, el acceso económico e informativo?
-104. Con respecto a la Observación general No. 14 del Comité de Derechos Económicos, Sociales y Culturales de la ONU, ¿se cumple la condición de aceptabilidad? En otras palabras, ¿los establecimientos, bienes y servicios de salud respetan la ética médica y son culturalmente apropiados, es decir, respetan la cultura, religión de los individuos, minorías, pueblos y comunidades atendidos?
-105. Con respecto a la Observación general No. 14 del Comité de Derechos Económicos, Sociales y Culturales de la ONU, ¿se cumple la condición de calidad? Es decir, ¿se cuenta con personal médico capacitado, medicamentos y equipos hospitalarios científicamente aprobados dentro del período
+Metric.find_or_create_by!(number: 63, indicator_number: 4, name: 'Número y porcentaje de hospitales, clínicas, redes, laboratorios clínicos y de investigación y la industria farmacéutica, así como otras instituciones de salud de la ciudad, que tienen campañas de información de salud preventiva y ofrecen información segura sobre medicamentos y salud, incluidas campañas de vacunación.')
+Metric.find_or_create_by!(number: 64, indicator_number: 4, name: 'Número y porcentaje de hospitales, clínicas, redes e industria farmacéutica, así como otras instituciones de salud de la ciudad que tienen proyectos y realizan acciones de responsabilidad sanitaria y social con poblaciones vulnerables (ancianos, niños, mujeres) y necesitadas en los alrededores.')
+Metric.find_or_create_by!(number: 65, indicator_number: 4, name: 'Número de espacios para la práctica de deportes y actividades físicas enfocados a la salud preventiva que brinda la ciudad.')
+Metric.find_or_create_by!(number: 66, indicator_number: 4, name: 'Cantidad y porcentaje de espacios/proyectos para deportes y actividades físicas que la ciudad universitaria pone a disposición de forma gratuita.')
+Metric.find_or_create_by!(number: 67, indicator_number: 4, name: 'Cantidad y porcentaje de medicamentos que la red de salud asociada pone a disposición de la comunidad de forma gratuita.')
+Metric.find_or_create_by!(number: 68, indicator_number: 4, name: 'Número de startups enfocadas en promover la salud en la ciudad.')
+Metric.find_or_create_by!(number: 69, indicator_number: 4, name: 'Número de startups enfocadas en la alimentación saludable de la ciudad.')
+Metric.find_or_create_by!(number: 70, indicator_number: 4, name: 'Número y porcentaje de profesionales de la salud que tienen capacitación en MIL o en un enfoque que prioriza la salud preventiva en la ciudad.')
+Metric.find_or_create_by!(number: 71, indicator_number: 4, name: 'Cantidad y porcentaje de alimentos, platos y bebidas producidos o servidos en la ciudad que buscan ser diversos y mejorar la salud.')
+Metric.find_or_create_by!(number: 72, indicator_number: 4, name: 'Existe un programa, sistema o Inteligencia Artificial (IA) destinado a generar noticias falsas en el sector salud.')
+Metric.find_or_create_by!(number: 73, indicator_number: 4, name: 'Se realiza el procesamiento integrado de información de hospitales, clínicas, redes, laboratorios clínicos y de investigación y de la industria farmacéutica, así como de otras instituciones de salud vinculadas a la ciudad, sobre enfermedades y especialmente sobre epidemias y pandemias.')
+Metric.find_or_create_by!(number: 74, indicator_number: 4, name: 'Existe una encuesta sistemática de datos epidemiológicos de las comunidades de la ciudad.')
+Metric.find_or_create_by!(number: 75, indicator_number: 4, name: 'Existe un plan anticrisis para contener situaciones epidémicas y pandémicas en la ciudad.')
+Metric.find_or_create_by!(number: 76, indicator_number: 4, name: 'Existe un canal de comunicación unificado e integrado entre las instituciones de salud, los servicios de asistencia social y los ciudadanos que moran en la ciudad.')
+Metric.find_or_create_by!(number: 77, indicator_number: 4, name: 'Existe un procesamiento integrado de información proveniente de hospitales, clínicas, redes, laboratorios clínicos y de investigación y de la industria farmacéutica, así como de otras instituciones de salud vinculadas a la ciudad y las ciudades circundantes.')
+Metric.find_or_create_by!(number: 78, indicator_number: 4, name: 'Existe un mapa de las empresas e instituciones interesadas en realizar donaciones o acciones de responsabilidad social para hospitales, clínicas, redes, laboratorios de investigación y la industria farmacéutica, así como otras instituciones de salud vinculadas a la ciudad.')
+Metric.find_or_create_by!(number: 79, indicator_number: 4, name: 'Cantidad y porcentaje de Inteligencia Artificial (IA) y blockchain que se utilizan para mapear la fuente en uso y reutilización en hospitales, clínicas, redes, laboratorios de investigación y la industria farmacéutica, así como otras instituciones de salud vinculadas a la ciudad.')
+Metric.find_or_create_by!(number: 80, indicator_number: 4, name: 'Existe una planificación para el combate y la prevención epidemiológica en el campus y sus alrededores.')
+Metric.find_or_create_by!(number: 81, indicator_number: 4, name: 'Número y porcentaje de instituciones de investigación interconectadas en la ciudad y otras ciudades del país y del mundo que utilizan Inteligencia Artificial (IA).')
+Metric.find_or_create_by!(number: 82, indicator_number: 4, name: 'Número y porcentaje de centros de control de la contaminación del aire en las fábricas que posee la ciudad.')
+Metric.find_or_create_by!(number: 83, indicator_number: 4, name: 'Existen manuales y textos con guías de salud, sistemas de salud preventivos y curativos que brindan orientación sobre medidas y procedimientos para protegerse de epidemias para los profesionales de la salud, las comunidades y la población circundante a la ciudad.')
+Metric.find_or_create_by!(number: 84, indicator_number: 4, name: '¿Existe un canal de comunicación unificado e integrado entre las instituciones de salud vinculadas a la ciudad?')
+Metric.find_or_create_by!(number: 85, indicator_number: 4, name: '¿Existe un canal de comunicación unificado e integrado entre las instituciones de salud vinculadas a la ciudad y la población atendida?')
+Metric.find_or_create_by!(number: 86, indicator_number: 4, name: '¿Se realizan programas o acciones de Medicina Preventiva con la Comunidad y la población circundante?')
+Metric.find_or_create_by!(number: 87, indicator_number: 4, name: '¿Existen programas o acciones dirigidas a controlar a las personas asintomáticas en el contexto de una epidemia o pandemia?')
+Metric.find_or_create_by!(number: 88, indicator_number: 4, name: '¿Existe algún plan o estudio sobre el uso de redes neuronales aplicado al diagnóstico de enfermedades?')
+Metric.find_or_create_by!(number: 89, indicator_number: 4, name: 'Existen manuales y directrices, sistemas preventivos de salud mental y salud general sobre los impactos psicológicos del teletrabajo, home office, nuevas formas de trabajo y aislamiento social.')
+Metric.find_or_create_by!(number: 90, indicator_number: 4, name: '¿Existe un sistema de gestión de residuos sanitarios?')
+Metric.find_or_create_by!(number: 91, indicator_number: 4, name: '¿Existe un sistema de medición diaria del nivel de contaminación del aire?')
+Metric.find_or_create_by!(number: 92, indicator_number: 4, name: '¿Existe un plan detallado de atención integral de salud (física y psicológica) para las personas infectadas durante y después de las epidemias?')
+Metric.find_or_create_by!(number: 93, indicator_number: 4, name: '¿Se realizan encuestas de información epidemiológica y estadística entre la población y los pacientes utilizando recursos, aplicaciones y otras nuevas tecnologías de Inteligencia Artificial?')
+Metric.find_or_create_by!(number: 94, indicator_number: 4, name: '¿Cuántos juegos electrónicos y deportes se utilizan para recabar información de la población, así como para informarla?')
+Metric.find_or_create_by!(number: 95, indicator_number: 4, name: '¿Cantidad y porcentaje de personas que tienen acceso a Internet y al sistema de salud a través de la web?')
+Metric.find_or_create_by!(number: 96, indicator_number: 4, name: 'Cantidad y porcentaje de ciudadanos y sus asociaciones de base que participan activamente en la recopilación de datos.')
+Metric.find_or_create_by!(number: 97, indicator_number: 4, name: 'Cantidad de innovaciones centradas en la salud generadas por la ciudad.')
+Metric.find_or_create_by!(number: 98, indicator_number: 4, name: 'Número de innovaciones centradas en la salud que utilizan las nuevas tecnologías que genera la ciudad.')
+Metric.find_or_create_by!(number: 99, indicator_number: 4, name: 'Número y porcentaje de comités de bioética de la ciudad que analizan problemas complejos como la aprobación de vacunas y otras investigaciones en el sector salud.')
+Metric.find_or_create_by!(number: 100, indicator_number: 4, name: 'Existe un registro seguro que integra la historia con toda la información sociodemográfica, sanitaria y estadística de todos los ciudadanos.')
+Metric.find_or_create_by!(number: 101, indicator_number: 4, name: '¿Participa la población en el proceso de toma de decisiones sobre temas relacionados con la salud a nivel comunitario?')
+Metric.find_or_create_by!(number: 102, indicator_number: 4, name: 'Con respecto a la Observación general No. 14 del Comité de Derechos Económicos, Sociales y Culturales de la ONU, ¿se cumple la condición de disponibilidad? Es decir, ¿hay una cantidad suficiente de instalaciones, bienes y servicios de salud pública y centros de servicios de atención médica, así como de programas, disponibles para servir a las comunidades y barrios de la ciudad?')
+Metric.find_or_create_by!(number: 103, indicator_number: 4, name: 'Con respecto a la Observación general No. 14 del Comité de Derechos Económicos, Sociales y Culturales de la ONU, ¿se cumple la condición de accesibilidad? En otras palabras, ¿los establecimientos, bienes y servicios de salud garantizan el acceso sin discriminación, especialmente a los sectores más vulnerables y marginados de la población, incluyendo el acceso a la ubicación física, el acceso económico e informativo?')
+Metric.find_or_create_by!(number: 104, indicator_number: 4, name: 'Con respecto a la Observación general No. 14 del Comité de Derechos Económicos, Sociales y Culturales de la ONU, ¿se cumple la condición de aceptabilidad? En otras palabras, ¿los establecimientos, bienes y servicios de salud respetan la ética médica y son culturalmente apropiados, es decir, respetan la cultura, religión de los individuos, minorías, pueblos y comunidades atendidos?')
+Metric.find_or_create_by!(number: 105, indicator_number: 4, name: 'Con respecto a la Observación general No. 14 del Comité de Derechos Económicos, Sociales y Culturales de la ONU, ¿se cumple la condición de calidad? Es decir, ¿se cuenta con personal médico capacitado, medicamentos y equipos hospitalarios científicamente aprobados dentro del período')
+
+#Indicator 5 - Cultura, patrimonio, arte, deporte, espiritualidad, diversidad religiosa, ocio y turismo
+Metric.find_or_create_by!(number: 106, indicator_number: 5, name: 'Cantidad y porcentaje de campañas de comunicación desarrolladas en la ciudad con foco en información sobre bienestar y calidad de vida.')
+Metric.find_or_create_by!(number: 107, indicator_number: 5, name: 'Cantidad y porcentaje de acciones articuladas con escuelas para la exhibición de películas y obras de teatro producidas por moradores.')
+Metric.find_or_create_by!(number: 108, indicator_number: 5, name: 'Número y porcentaje de Museos que se articulan fuera de sus muros, utilizando sus espacios para debatir sobre los medios y el acceso a la información.')
+Metric.find_or_create_by!(number: 109, indicator_number: 5, name: 'Cantidad y porcentaje de acciones/programas para proyectar películas en conjunto con las escuelas con el propósito de educar a sus estudiantes y nuevas generaciones en el desarrollo de habilidades AMI.')
+Metric.find_or_create_by!(number: 110, indicator_number: 5, name: 'Número y porcentaje de startups enfocadas al arte en la ciudad.')
+Metric.find_or_create_by!(number: 111, indicator_number: 5, name: '¿Cantidad y porcentaje de personas de la ciudad que practican algún tipo de actividad deportiva?')
+Metric.find_or_create_by!(number: 112, indicator_number: 5, name: 'Cantidad y porcentaje de aplicaciones y sistemas de Inteligencia Artificial orientados a utilizar el deporte y la cultura de forma ética.')
+Metric.find_or_create_by!(number: 113, indicator_number: 5, name: 'Cantidad y porcentaje de actividades deportivas y culturales promovidas en espacios públicos exteriores con enfoque MIL, con el fin de promover la interacción entre las personas, la apropiación creativa del espacio público y fortalecer el vínculo de pertenencia con el espacio, sin tener relaciones monetarias de por medio.')
+Metric.find_or_create_by!(number: 114, indicator_number: 5, name: 'Número y porcentaje de agencias de la ciudad que cuentan con carteles de señalización urbana inteligente, integrados con plataformas digitales, códigos QR y otros.')
+Metric.find_or_create_by!(number: 115, indicator_number: 5, name: '¿El Ayuntamiento, a través de su agencia de preservación, publica una base de datos en la que justifica y enumera sus bienes históricos, artísticos, arquitectónicos y arqueológicos, así como su patrimonio inmaterial?')
+Metric.find_or_create_by!(number: 116, indicator_number: 5, name: '¿El Ayuntamiento realiza campañas de comunicación enfocadas a la defensa del Patrimonio Cultural para que la Comunidad pueda conocer, valorar y defender su patrimonio?')
+Metric.find_or_create_by!(number: 117, indicator_number: 5, name: '¿Tiene la ciudad una propuesta planificada que establezca pautas para la restauración y recalificación del patrimonio arquitectónico, con el fin de incentivar nuevos usos para edificios antiguos?')
+Metric.find_or_create_by!(number: 118, indicator_number: 5, name: '¿Cuenta la ciudad con un programa que establezca y difunda en una campaña de comunicación un calendario y lugar para eventos y celebraciones culturales con el fin de difundir su Patrimonio Inmaterial?')
+Metric.find_or_create_by!(number: 119, indicator_number: 5, name: 'Número y porcentaje de empleados que trabajan en estas áreas (Cultura, arte, patrimonio, turismo ocio) que han recibido algún tipo de formación en MIL.')
+Metric.find_or_create_by!(number: 120, indicator_number: 5, name: 'La ciudad tiene planificada una propuesta de uso del espacio para promover la cultura de manera creativa e inclusiva')
+Metric.find_or_create_by!(number: 121, indicator_number: 5, name: '¿Existen políticas públicas para proteger y promover manifestaciones de espiritualidad vinculadas a sus héroes de la ciudad, cuidando la memoria histórica y los lugares donde crecieron y nacieron?')
+Metric.find_or_create_by!(number: 122, indicator_number: 5, name: '¿Existen políticas del ayuntamiento para promover el respeto por la religión y la diversidad religiosa?')
+Metric.find_or_create_by!(number: 123, indicator_number: 5, name: '¿Cuántos eventos organiza el ayuntamiento cada año para promover el respeto por la religión y la diversidad religiosa?')
+Metric.find_or_create_by!(number: 124, indicator_number: 5, name: '¿Existen políticas del ayuntamiento para el respeto por las personas ateas dentro y fuera de la internet?')
+Metric.find_or_create_by!(number: 125, indicator_number: 5, name: '¿Existen leyes que protejan la práctica ecuménica de diferentes cultos religiosos? ¿Existen políticas públicas que sensibilicen sobre la importancia de valorar la espiritualidad para la salud individual, colectiva y de la ciudad?')
+Metric.find_or_create_by!(number: 126, indicator_number: 5, name: '¿La ciudad promueve el diálogo entre personas de diferentes religiones en la web y los ecosistemas cara a cara?')
+Metric.find_or_create_by!(number: 127, indicator_number: 5, name: '¿Cuántas escuelas hay enseñando sobre religión de forma ecuménica?')
+Metric.find_or_create_by!(number: 128, indicator_number: 5, name: '¿Existe alguna comisión en la ciudad que promueva la remoción de la barrera cultural a la comunicación llamada religiocentrismo (mi religión es el centro del mundo y las demás son inferiores)?')
+Metric.find_or_create_by!(number: 129, indicator_number: 5, name: '¿Cuántos espacios ecuménicos, físicos y digitales tiene la ciudad?')
+Metric.find_or_create_by!(number: 130, indicator_number: 5, name: '¿Cuántos mecanismos, leyes, regulaciones tiene la ciudad para combatir el discurso de odio y las noticias falsas de carácter religioso?')
+Metric.find_or_create_by!(number: 131, indicator_number: 5, name: '¿Se ponen en práctica estos mecanismos, leyes, normativas que tiene la ciudad para combatir el discurso de odio y las fake news de carácter religioso?')
+Metric.find_or_create_by!(number: 132, indicator_number: 5, name: '¿Se permiten símbolos de todas las religiones en los espacios públicos?')
+Metric.find_or_create_by!(number: 133, indicator_number: 5, name: '¿Existen políticas y medidas en la ciudad para preservar y mejorar la historia de los pueblos originarios?')
+Metric.find_or_create_by!(number: 134, indicator_number: 5, name: '¿Se valora y promueve en la ciudad el conocimiento religioso de diferentes culturas sobre la cura y el tratamiento de enfermedades que ha sido previamente aprobado por la experiencia práctica o la ciencia?')
+Metric.find_or_create_by!(number: 135, indicator_number: 5, name: '¿Cuántas cátedras de conocimiento interdisciplinar y diálogo entre los diferentes campos del conocimiento religioso hay en las universidades de la ciudad?')
+Metric.find_or_create_by!(number: 136, indicator_number: 5, name: '¿La prensa tradicional y digital promueve un diálogo efectivo entre los distintos sectores urbanos y religiosos?')
+Metric.find_or_create_by!(number: 137, indicator_number: 5, name: '¿Cuántas campañas efectivas de la ciudad para combatir las noticias falsas y el discurso de odio religioso?')
+Metric.find_or_create_by!(number: 138, indicator_number: 5, name: '¿Cuántas aplicaciones y plataformas web hay en la ciudad para combatir las noticias falsas y el discurso de odio religioso?')
+Metric.find_or_create_by!(number: 139, indicator_number: 5, name: '¿Fomenta el surgimiento de redes que favorezcan la conjugación de la competencia técnica con las competencias éticas e interculturales de diferentes sectores y actores responsables del cuidado de las religiones?')
+Metric.find_or_create_by!(number: 140, indicator_number: 5, name: '¿Cuántos eventos se realizan anualmente en la ciudad para celebrar su diversidad cultural y étnica?')
+Metric.find_or_create_by!(number: 141, indicator_number: 5, name: '¿Cuántas personas capacitadas en un enfoque de MIL o AMI transdisciplinario, ético y ecuménico para la atención, recepción, mediación y resolución de problemas, conflictos religiosos que tiene la ciudad?')
+
+#Indicator 6 - Educación
+Metric.find_or_create_by!(number: 142, indicator_number: 6, name: 'Cantidad y porcentaje de materias relacionadas con el enfoque MIL y anti fake news están incluidas en el plan de estudios de enseñanza de los estudiantes de la ciudad;')
+Metric.find_or_create_by!(number: 143, indicator_number: 6, name: 'Cuántas acciones impulsa las escuelas y universidades para incentivar a los estudiantes a utilizar las bibliotecas y leer en medios físicos y digitales;')
+Metric.find_or_create_by!(number: 144, indicator_number: 6, name: 'Cantidad y porcentaje de acciones en todos los Institutos, Escuelas y Facultades de la ciudad que utilizan sus espacios para debatir sobre los medios y el acceso a la información;')
+Metric.find_or_create_by!(number: 145, indicator_number: 6, name: 'Número y porcentaje de docentes que recibieron algún tipo de formación o capacitación en MIL y(o) anti fake news;')
+Metric.find_or_create_by!(number: 146, indicator_number: 6, name: 'Cantidad y porcentaje de startups enfocadas en la educación tiene la ciudad;')
+Metric.find_or_create_by!(number: 147, indicator_number: 6, name: 'Cantidad y porcentaje de aplicaciones en la ciudad que utilizan por motivos educativos;')
+Metric.find_or_create_by!(number: 148, indicator_number: 6, name: 'Cantidad y porcentaje de aplicaciones creadas en la ciudad por motivos de educación;')
+Metric.find_or_create_by!(number: 149, indicator_number: 6, name: 'Cantidad y porcentaje de cursos gratuitos de educación a distancia proporcionados sin costo para los moradores de la ciudad sobre cultura, arte, proyectos socioculturales, gestión de proyectos y temas de AMI')
+Metric.find_or_create_by!(number: 150, indicator_number: 6, name: 'Número y porcentaje de institutos, escuelas y colegios que se adhieren a las métricas de MIL Cities y que funcionan como ciudades universitarias MIL;')
+Metric.find_or_create_by!(number: 151, indicator_number: 6, name: '¿Existen manuales sobre cómo trabajar y educar a los niños, niñas y adolescentes cuando se trabaja en casa siguiendo el enfoque MIL?')
+Metric.find_or_create_by!(number: 152, indicator_number: 6, name: 'Cantidad y porcentaje de programas destinados a difundir la producción científica a la comunidad y sociedad.')
+Metric.find_or_create_by!(number: 153, indicator_number: 6, name: '¿Cuántos sistemas de información que trabajan con los datos de los estudiantes y(o) asignaturas de todos los cursos de la ciudad procesados con Inteligencia Artificial con vistas a mejorar la calidad de la docencia y cursos que se ofrecen?')
+Metric.find_or_create_by!(number: 154, indicator_number: 6, name: '¿Existen políticas, estrategias y planes educativos para la promoción de la salud en la ciudad y promover un cambio de la cultura de salud de la ciudad? ¿Qué lugar ocupan dentro del total de otras áreas docentes?')
+Metric.find_or_create_by!(number: 155, indicator_number: 6, name: '¿Cantidad y porcentaje de programas educativos en la enseñanza formal e informal de la ciudad que hacen énfasis en los factores éticos?')
+Metric.find_or_create_by!(number: 156, indicator_number: 6, name: '¿Cantidad y porcentaje de programas educativos en la enseñanza formal e informal de la ciudad que hacen énfasis en el emprendimiento?')
+Metric.find_or_create_by!(number: 157, indicator_number: 6, name: 'Cantidad y porcentaje de programas educativos en la escuelas, universidades y plataformas de educación formal e informal de la ciudad que están direccionados a educar en MIL a la familia de los alumnos.')
+Metric.find_or_create_by!(number: 158, indicator_number: 6, name: 'Cantidad y porcentaje de programas educativos en la enseñanza formal e informal de la ciudad que hacen énfasis en los factores género.')
+Metric.find_or_create_by!(number: 159, indicator_number: 6, name: 'Cantidad y porcentaje de programas educativos en la enseñanza formal e informal de la ciudad que hacen énfasis en la innovación social.')
+Metric.find_or_create_by!(number: 160, indicator_number: 6, name: 'Cantidad y porcentaje de eventos y competiciones envolviendo a los alumnos de cursos y edades diversas para mostrar las experiencias, enseñamientos y juegos basados en MIL.')
+Metric.find_or_create_by!(number: 161, indicator_number: 6, name: 'Cantidad y porcentaje de programas educativos en la enseñanza formal e informal de la ciudad que enseñan a trascender las barreras culturales en la comunicación de género, edad, étnicas, discapacitados, ¿con emigrantes y otros grupos vulnerables?')
+
+#Indicator 7 - Asociaciones, sindicatos, ONG, proyectos socioculturales y otros actores no tradicionales
+Metric.find_or_create_by!(number: 162, indicator_number: 7, name: 'Número y porcentaje de sindicatos, gremios y ONGs que se articulan fuera de sus espacios, utilizando espacios públicos y privados para debatir sobre medios y acceso a la información.')
+Metric.find_or_create_by!(number: 163, indicator_number: 7, name: 'Cantidad y porcentaje de acciones de los sindicatos de maestros discuten sobre el MIL.')
+Metric.find_or_create_by!(number: 164, indicator_number: 7, name: 'Número y porcentaje de Colegios de Abogados y similares que recibieron algún tipo de capacitación o capacitación en MIL y anti fake news.')
+Metric.find_or_create_by!(number: 165, indicator_number: 7, name: 'Cantidad y porcentaje de proyectos socioculturales comunitarios en la ciudad universitaria enfocados en el enfoque MIL.')
+Metric.find_or_create_by!(number: 166, indicator_number: 7, name: 'Cantidad y porcentaje de programas de ONG y otras entidades no tradicionales con jóvenes, mujeres, inmigrantes, negros, indígenas, personas con discapacidad, etc., y otros grupos vulnerables.')
+Metric.find_or_create_by!(number: 167, indicator_number: 7, name: 'Número de actores no tradicionales en el sistema educativo como ONG, proyectos socioculturales, startups, etc. tiene la ciudad universitaria, involucrada en los procesos educativos.')
+Metric.find_or_create_by!(number: 168, indicator_number: 7, name: 'Número de estas demandas que ya se han cumplido y soluciones puestas en práctica por año en el sector.')
+Metric.find_or_create_by!(number: 169, indicator_number: 7, name: 'Número y porcentaje de startups enfocadas en la educación, la cultura y el arte en la ciudad.')
+Metric.find_or_create_by!(number: 170, indicator_number: 7, name: 'Número y porcentaje de proyectos sociales y comunitarios, profesores, maestros y personas que han recibido algún tipo de capacitación de afrontamiento MIL o fake news.')
+
+#Indicator 8 - Vehículos y medios de comunicación
+Metric.find_or_create_by!(number: 171, indicator_number: 8, name: 'Cantidad y porcentaje de medios y agencias de marketing que realizan campañas MIL y anti fake news en la ciudad.')
+Metric.find_or_create_by!(number: 172, indicator_number: 8, name: '¿Cuántos canales de televisión que participan en MIL y campañas anti fake news en la ciudad?')
+Metric.find_or_create_by!(number: 173, indicator_number: 8, name: '¿Cuántas y en qué porciento del total de radios tradicionales participan en MIL y campañas anti fake news?')
+Metric.find_or_create_by!(number: 174, indicator_number: 8, name: '¿Cuántas estaciones de radio por Internet y que porciento representan del total que participan de acciones de MIL y campañas contra las noticias falsas?')
+Metric.find_or_create_by!(number: 175, indicator_number: 8, name: 'Cantidad y porcentaje de revistas y periódicos impresos que participan en MIL y campañas anti fake news.')
+Metric.find_or_create_by!(number: 176, indicator_number: 8, name: 'Número y porcentaje de portales, plataformas, sitios y blogs que participan en MIL y campañas anti fake news.')
+Metric.find_or_create_by!(number: 177, indicator_number: 8, name: 'Número y porcentaje de canales puestos a disposición por la Rectoría para escuchar a la ciudadanía y sus demandas y anti fake news.')
+Metric.find_or_create_by!(number: 178, indicator_number: 8, name: 'Cantidad y porcentaje de periódicos y revistas de la ciudad que publican artículos sobre programas y debates MIL, así como contra fake news.')
+Metric.find_or_create_by!(number: 179, indicator_number: 8, name: 'Cantidad y porcentaje de programas de comunicación integrada para medios en línea y fuera de línea. ')
+Metric.find_or_create_by!(number: 180, indicator_number: 8, name: 'Número y porcentaje de plataformas de noticias sobre cada instituto, escuela o colegio existente.')
+Metric.find_or_create_by!(number: 181, indicator_number: 8, name: 'Cantidad y porcentaje de programas educativos enfocados en el tema MIL con el objetivo de promover un cambio en la mentalidad de la comunidad.')
+
+#Indicator 9 - Inteligencia artificial, startups y canales digitales
+Metric.find_or_create_by!(number: 182, indicator_number: 9, name: 'Cantidad y porcentaje de tecnologías (Inteligencia Artificial o sistemas de IA, Realidad Virtual y Aumentada) que utilizan datos de la Ciudad y áreas circundantes en función de la salud, la cultura y la educación.')
+Metric.find_or_create_by!(number: 183, indicator_number: 9, name: 'Cantidad y porcentaje de tecnologías y aplicaciones (sistemas de IA, Realidad Virtual y Aumentada, robots, Big Data, etc.) que se crearon en la ciudad dirigidas a la salud, cultura, educación y la comunidad.')
+Metric.find_or_create_by!(number: 184, indicator_number: 9, name: 'Número y porcentaje de profesionales en la ciudad, empleados centros de trabajo envueltos en estos temas MIL.')
+Metric.find_or_create_by!(number: 185, indicator_number: 9, name: 'Cantidad y porcentaje de redes sociales digitales y presenciales que tiene la ciudad preocupada por los temas MIL.')
+Metric.find_or_create_by!(number: 186, indicator_number: 9, name: 'Número y porcentaje de startups que tienen propósitos MIL en cuanto a cultura, seguridad, salud, recreación, servicios comunitarios')
+Metric.find_or_create_by!(number: 187, indicator_number: 9, name: 'Número y porcentaje de startups que tienen como objetivo ayudar a personas con discapacidad, adolescentes, personas mayores que moran en la ciudad a convivir en sociedad de forma sostenible.')
+Metric.find_or_create_by!(number: 188, indicator_number: 9, name: 'La ciudad posee y aplica algún tipo de software o aplicación contra las noticias falsas.')
+Metric.find_or_create_by!(number: 189, indicator_number: 9, name: '¿Los bancos ubicados en la ciudad cuentan con tecnologías para facilitar el acceso a personas con discapacidad física, necesidades especiales y otros grupos vulnerables, como mujeres, negros, jóvenes, etcétera?')
+Metric.find_or_create_by!(number: 190, indicator_number: 9, name: '¿Existen manuales sobre cómo trabajar, desarrollar rutinas y precauciones psicológicas necesarias cuando se trabaja vía Internet, en casa?')
+Metric.find_or_create_by!(number: 191, indicator_number: 9, name: '¿Existe algún plan o estudio que planee utilizar la inteligencia artificial en sistemas de pregrado y posgrado de las universidades de la ciudad?')
+Metric.find_or_create_by!(number: 192, indicator_number: 9, name: '¿Existe algún plan o estudio sobre cómo mejorar el sistema de información de la Universidad, ¿cómo abolir los documentos PDF e implementar métodos para completar la información que faciliten el uso de la ciencia de datos?')
+Metric.find_or_create_by!(number: 193, indicator_number: 9, name: '¿Existen proyectos creados por startups en la ciudad como aplicaciones colaborativas, que involucran la participación comunitaria y ciudadana enfocada en temas como seguridad en ciudad, eventos, entre otros?')
+
+#Indicator 10 - Seguridad ciudadana
+Metric.find_or_create_by!(number: 194, indicator_number: 10, name: 'Número y porcentaje del total de aplicaciones y programas para garantizar la seguridad de la ciudad, entendido como que haya menos violencia, robos, asaltos etcétera.')
+Metric.find_or_create_by!(number: 195, indicator_number: 10, name: 'Número de aplicaciones y cámaras (webcam) puestas a disposición por la ciudad para garantizar la seguridad.')
+Metric.find_or_create_by!(number: 196, indicator_number: 10, name: 'Número de aplicaciones y plataformas que tiene la ciudad para monitorear, prevenir, informar y enfrentar delitos/desastres/accidentes, etcétera.')
+Metric.find_or_create_by!(number: 197, indicator_number: 10, name: 'Número y porcentaje de personas en la ciudad que están conectadas y utilizan con frecuencia estas aplicaciones para garantizar su seguridad.')
+Metric.find_or_create_by!(number: 198, indicator_number: 10, name: 'Número y porcentaje de agentes de policía y agentes del orden que recibieron formación e información MIL.')
+Metric.find_or_create_by!(number: 199, indicator_number: 10, name: 'Número de personas responsables de la seguridad de los accesos de cada escuela, instituto y colegio.')
+Metric.find_or_create_by!(number: 200, indicator_number: 10, name: 'Número de cámaras de seguridad repartidas por el campus.')
+Metric.find_or_create_by!(number: 201, indicator_number: 10, name: '¿Existe algún proyecto para implementar inteligencia artificial e IoT o Internet de las cosas para garantizar la seguridad de la ciudad, entendida como que haya menos violencia, robos, asaltos, etcétera?')
+Metric.find_or_create_by!(number: 202, indicator_number: 10, name: '¿Existe un plan o estudio sobre cómo implementar Inteligencia Artificial en la iluminación de la ciudad?')
+
+#Indicator 11 - Jóvenes, mujeres, negros, indígenas, LGBTQ+, migrantes, discapacitados y otros grupos vulnerables
+Metric.find_or_create_by!(number: 203, indicator_number: 11, name: 'Cantidad de proyectos, grupos y redes informales de jóvenes, mujeres, negros, indígenas, LGBTQ+ y otros grupos vulnerables, creados por ellos mismos que tiene la ciudad.')
+Metric.find_or_create_by!(number: 204, indicator_number: 11, name: 'Número y porcentaje de jóvenes mujeres, negros, indígenas, LGBTQ+ y otros grupos vulnerables que participan como líderes en proyectos institucionales y empresas en la ciudad.')
+Metric.find_or_create_by!(number: 205, indicator_number: 11, name: 'Cantidad y porcentaje de canales de comunicación digital que cuentan con información para jóvenes, mujeres, negros, indígenas, LGBTQ+ y otros grupos vulnerables, elaborada por ellos.')
+Metric.find_or_create_by!(number: 206, indicator_number: 11, name: 'Cantidad y porcentaje de programas en estaciones de radio y televisión que tienen información para jóvenes, mujeres, negros, indígenas, LGBTQ+ y otros grupos vulnerables y son elaborados por ellos.')
+Metric.find_or_create_by!(number: 207, indicator_number: 11, name: 'Número y porcentaje de startups dirigidas por jóvenes, mujeres, negros, indígenas, LGBTQ+ y otros grupos vulnerables en la ciudad. ')
+Metric.find_or_create_by!(number: 208, indicator_number: 11, name: 'Número de servicios de monitoreo del acoso (bulliying) y ciberacoso (cyberbulliiying), así como de apoyo a las personas víctimas de estos procesos. ')
+
+#Indicator 12 - Medio ambiente y sostenibilidad
+Metric.find_or_create_by!(number: 209, indicator_number: 12, name: 'Número de espacios presenciales que tiene la ciudad para discutir temas ecológicos.')
+Metric.find_or_create_by!(number: 210, indicator_number: 12, name: 'Cantidad y porcentaje de plataformas web que tiene la ciudad para discutir temas ambientales.')
+Metric.find_or_create_by!(number: 211, indicator_number: 12, name: 'Cantidad y porcentaje de aplicaciones destinadas a resolver problemas ecológicos que posee la ciudad.')
+Metric.find_or_create_by!(number: 212, indicator_number: 12, name: 'Cantidad y porcentaje de startups con enfoque ecológico propias de la ciudad')
+Metric.find_or_create_by!(number: 213, indicator_number: 12, name: 'Cantidad y porcentaje de investigaciones con enfoque ecológico tiene la ciudad.')
+Metric.find_or_create_by!(number: 214, indicator_number: 12, name: 'Cantidad de soluciones ecológicas y la reducción de impactos negativos de la industria y los servicios, como la reducción de la contaminación, ha implementado la ciudad.')
+Metric.find_or_create_by!(number: 215, indicator_number: 12, name: 'Cantidad de soluciones ecológicas y reductoras de impactos negativos de la industria y los servicios, como la reducción de la contaminación, ¿ha desarrollado y propuesto la ciudad a la sociedad?')
+Metric.find_or_create_by!(number: 216, indicator_number: 12, name: 'Cantidad y porcentaje de edificios y edificaciones en la ciudad que utilizan materiales ecológicos en su construcción.')
+Metric.find_or_create_by!(number: 217, indicator_number: 12, name: 'Cantidad y porcentaje de programas y proyectos para reciclar productos y servicios.')
+Metric.find_or_create_by!(number: 218, indicator_number: 12, name: 'Cantidad y porcentaje de programas y proyectos para la reutilización de productos y servicios.')
+Metric.find_or_create_by!(number: 219, indicator_number: 12, name: 'Cantidad y porcentaje de los pasos del proceso de reciclaje y recolección de residuos que se monitorean y administran automáticamente o de otra manera.')
+Metric.find_or_create_by!(number: 220, indicator_number: 12, name: 'La ciudad cuenta con un sistema de inspección para que se cumplan las medidas ambientales legalmente sancionadas.')
+Metric.find_or_create_by!(number: 221, indicator_number: 12, name: 'Cantidad y porcentaje de fuentes de energía renovable como la eólica, hidráulica, residual u otra energía utilizada por la ciudad.')
+Metric.find_or_create_by!(number: 222, indicator_number: 12, name: 'La ciudad tiene un plan/proyecto colaborativo para limpiar los ríos que la atraviesan.')
+Metric.find_or_create_by!(number: 223, indicator_number: 12, name: 'Cantidad y porcentaje de papel gastado en la ciudad.')
+Metric.find_or_create_by!(number: 224, indicator_number: 12, name: '¿Tiene la ciudad objetivos para reducir la producción de residuos? Si es así, ¿cuáles?')
+Metric.find_or_create_by!(number: 225, indicator_number: 12, name: '¿Tiene la ciudad metas para reducir el consumo eléctrico? Si es así, ¿cuáles?')
+Metric.find_or_create_by!(number: 226, indicator_number: 12, name: '¿Tiene la ciudad objetivos para reducir el consumo de papel? Si es así, ¿cuáles?')
+Metric.find_or_create_by!(number: 227, indicator_number: 12, name: '¿Tiene la ciudad objetivos de reducción del consumo de agua? Si es así, ¿cuáles?')
+Metric.find_or_create_by!(number: 228, indicator_number: 12, name: 'La ciudad tiene o ha creado software y aplicaciones para asegurar su sustentabilidad ambiental, así como sus servicios, industrias y productos (Cantidad).')
+Metric.find_or_create_by!(number: 229, indicator_number: 12, name: 'Cantidad y porcentaje de fuentes de energía renovable como la eólica, solar, hidroeléctrica, biogás (gas obtenido de la fermentación anaeróbica de residuos orgánicos) u otras que utilice la ciudad.')
+Metric.find_or_create_by!(number: 230, indicator_number: 12, name: 'Número y porcentaje de localidades de la ciudad que generan algún tipo de energía.')
+Metric.find_or_create_by!(number: 231, indicator_number: 12, name: '¿Se realiza recogida selectiva de basura y en qué porcentaje en la ciudad?')
+Metric.find_or_create_by!(number: 232, indicator_number: 12, name: '¿Cantidad y porcentaje de residuos en la ciudad que se recicla?')
+Metric.find_or_create_by!(number: 233, indicator_number: 12, name: '¿Cómo se gestiona el exceso de energía cuando se produce?')
+Metric.find_or_create_by!(number: 234, indicator_number: 12, name: '¿Se lleva a cabo un seguimiento del uso del agua; en qué porcentaje?')
+Metric.find_or_create_by!(number: 235, indicator_number: 12, name: 'Cantidad y porcentaje de controles de aire limpio realizados.')
+Metric.find_or_create_by!(number: 236, indicator_number: 12, name: '¿Existe un sistema adecuado para el tratamiento de residuos provocados por tratamientos derivados de epidemias?')
+
+#Indicator 13 - Métricas de integración general
+Metric.find_or_create_by!(number: 237, indicator_number: 13, name: '(Intensidad de integración con otros procesos/servicios y soluciones, grado de complementariedad dentro del sistema integrado de procesos/servicios y soluciones de la ciudad)')
+Metric.find_or_create_by!(number: 238, indicator_number: 13, name: '¿Conoce la ciudad los desafíos y problemas que enfrenta según sus ciudadanos? ¿En qué porcentaje?')
+Metric.find_or_create_by!(number: 239, indicator_number: 13, name: 'Cantidad y porcentaje de soluciones innovadoras sostenibles implementadas por la ciudad.')
+Metric.find_or_create_by!(number: 240, indicator_number: 13, name: 'Cantidad y porcentaje de soluciones innovadoras sostenibles creadas en la ciudad.')
+Metric.find_or_create_by!(number: 241, indicator_number: 13, name: 'Impacto financiero (Estimación del monto total de Inversión en soluciones MIL realizadas por la ciudad).')
+Metric.find_or_create_by!(number: 242, indicator_number: 13, name: 'Impacto económico (estimación de la cantidad de recursos financieros que se optimizaron).')
+Metric.find_or_create_by!(number: 243, indicator_number: 13, name: 'Tasa de aprobación: número de propuestas de soluciones MIL innovadoras para la ciudad contra propuestas aprobadas por órganos competentes. ')
+Metric.find_or_create_by!(number: 244, indicator_number: 13, name: 'Número de institutos, escuelas y colegios en la ciudad y porcentaje que utilizan el concepto de Comunicación Integrada (Integrando modalidades de Comunicación Institucional, Comercial, Interna y Administrativa).')
+Metric.find_or_create_by!(number: 245, indicator_number: 13, name: 'Número de institutos, escuelas y universidades de la ciudad y porcentaje que adoptan alguna solución MIL innovadora.')
+Metric.find_or_create_by!(number: 246, indicator_number: 13, name: '¿La identidad visual de Ciudad está alineada con el perfil de una ciudad MIL?')
+Metric.find_or_create_by!(number: 247, indicator_number: 13, name: '¿Existen actualmente recursos tecnológicos capaces de transformar loes espacios urbanos en una ciudad inteligente? De no ser así, ¿podría la asociación con empresas cubrir la necesidad?')
+Metric.find_or_create_by!(number: 248, indicator_number: 13, name: '¿Cantidad y porcentaje de los procesos de gestión y mantenimiento de toda la ciudad que se basan en bases de datos inteligentes?')
+Metric.find_or_create_by!(number: 249, indicator_number: 13, name: '¿Cantidad y porcentaje de todos los servicios ofrecidos en la ciudad que son realizados de forma automática?')
+Metric.find_or_create_by!(number: 250, indicator_number: 13, name: 'Cantidad y porcentaje de todos los servicios ofrecidos por la ciudad que se integran y complementan entre sí.')
+Metric.find_or_create_by!(number: 251, indicator_number: 13, name: '¿Número y porcentaje de otras ciudades nacionales e internacionales incorporadas a la red de contactos inteligentes de la ciudad analizada? ¿Esta esa ciudad incorporada a la red Mundial de Ciudades MIL de UNESCO?')
+Metric.find_or_create_by!(number: 252, indicator_number: 13, name: 'Incorporación de la ciudad universitaria a la red de Ciudades MIL nacionales e internacionales')
+Metric.find_or_create_by!(number: 253, indicator_number: 13, name: '¿Está integrada la información producida en los diferentes procesos de gestión y sectores administrativos de la ciudad? ¿Cuál porcentaje?')
