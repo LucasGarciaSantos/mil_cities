@@ -1,0 +1,32 @@
+<div class="row row-cols-1 row-cols-md-3 g-4">
+  <% @libraries.each do |library|%>
+    <div class="col">
+      <div class="card shadow-lg h-100 m-3">
+    
+        <img src="<%= library.image %>" class="card-img-top" alt="...">
+
+        <div class="card-body">
+          <h5 class="card-title"><%= library.name %></h5>
+          <p class="card-text"><%= library.description %></p>
+        </div>
+
+      <ul class="list-group">
+        <% @metrics.each do |metric| %>
+          <li class="list-group-item"><%= metric.name %></li>
+<div class="input-group flex-nowrap">
+  <span class="input-group-text" id="addon-wrapping">Nota: </span>
+  <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="addon-wrapping">
+</div>
+        <% end %>
+      </ul>
+    
+        <div class="d-grid">
+          <% if user_signed_in? %>
+            <%= link_to 'Detalhes', library_path(library), :class => "btn btn-primary m-3" %>
+          <% end %>
+        </div>
+      
+      </div>
+    </div>
+  <% end %>
+</div>

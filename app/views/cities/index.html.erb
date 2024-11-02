@@ -12,21 +12,22 @@
   <% @cities.each do |city|%>
     <div class="col">
       <div class="card shadow-lg h-100 m-3">
-    
+        <div class="card-header d-flex">
+          <h5 class="card-title"><%= city.name %></h5>
+          <span class="fw-bold ms-auto text-muted">100%</span>
+        </div>
+      
         <img src="<%= city.image %>" class="card-img-top" alt="...">
 
         <div class="card-body">
-          <h5 class="card-title"><%= city.name %></h5>
           <p class="card-text"><%= city.description %></p>
         </div>
     
-        <div class="d-grid">
-          <% if user_signed_in? %>
-            <%= link_to 'Detalhes', city_path(city), :class => "btn btn-primary m-3" %>
-            <%= link_to 'Editar', edit_city_path(city), :class => "btn btn-primary m-3" %>
-          <% end %>
-        </div>
-      
+        <% if user_signed_in? %>
+          <%= link_to 'Editar', edit_city_path(city), :class => "btn btn-outline-primary m-1" %>
+          <%= link_to 'Avaliar', cities_places_path(city), :class => "btn btn-outline-primary m-1" %>
+          <%= link_to 'Adicionar Lugares', city_path(city), :class => "btn btn-outline-primary m-1 mb-3" %>
+        <% end %>
       </div>
     </div>
   <% end %>
