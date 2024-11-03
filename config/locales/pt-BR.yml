@@ -237,6 +237,31 @@ pt-BR:
   mil_cities: Cidades MIL
   register: Cadastrar
   want_leave: Deseja sair?
+  #Indicadores
+  indicator_1: Governação da Câmara Municipal, instituições públicas e cidadania
+  indicator_2: Planeamento urbano, estradas, modos, meios de transporte prioritários e mobilidade
+  indicator_3: Bibliotecas
+  indicator_4: Saúde
+  indicator_5: Cultura, património, arte, desporto, espiritualidade, diversidade religiosa, lazer e turismo
+  indicator_6: Educação
+  indicator_7: Associações, sindicatos, ONG, projectos socioculturais e outros agentes não tradicionais
+  indicator_8: Media, agências de comunicação e marketing
+  indicator_9: Inteligência artificial, start-ups e canais digitais
+  indicator_10: Segurança dos cidadãos
+  indicator_11: Jovens, mulheres, negros, indígenas, LGBTQI+ e outros grupos vulneráveis
+  indicator_12: Ambiente e sustentabilidade
+  indicator_13: Métricas de integração global
+  #Indicador 1
+  metric_1: Quantas leis e políticas públicas a cidade tem em relação à AMI?
+  metric_2: Orçamento da prefeitura e a porcentagem dele dedicada às questões da AMI.
+  metric_3: A prefeitura tem uma política de verificação de fatos para combater a disseminação de notícias falsas relacionadas à cidade?
+  metric_4: A câmara municipal organiza eventos relacionados com a Semana Global da AMI.
+  metric_5: A câmara municipal publica mapas de acesso à informação em locais públicos (quantidade).
+  metric_6: A prefeitura tem um programa ou projeto com o objetivo de articular e aprimorar as ações locais relacionadas à AMI, a fim de integrá-las e torná-las acessíveis a todos os cidadãos.
+  metric_7: Quantidade e percentual suficientes de novos serviços na cidade para atender aos requisitos de uma cidade com AMI.
+  metric_8: Número e percentual de programas de formação em AMI oferecidos pela prefeitura ou por outras entidades para mulheres, jovens, imigrantes, negros, indígenas, pessoas com deficiência etc. e outros grupos vulneráveis.
+  metric_9: Número e porcentagem de mulheres, negros, migrantes, indígenas, pessoas com deficiência etc. e outros grupos vulneráveis em posições de destaque em cargos políticos e administrativos.
+  metric_10: O plano diretor da cidade ou o plano diretor administrado pelo conselho municipal tem entre suas diretrizes tornar-se uma cidade MIL.
   #Metrics - Indicator 3 - Bilioteca
   metric_54: Número e percentual de bibliotecas da cidade que adotaram os conceitos da AMI.
   metric_55: Número de ações literárias e oficinas com autores, voltadas para adolescentes e crianças, que ensinam como pesquisar e encontrar fontes seguras para pesquisa, realizadas pelas bibliotecas por ano.

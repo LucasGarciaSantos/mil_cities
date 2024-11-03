@@ -9,7 +9,21 @@ es:
   libraries: Bibliotecas
   register: Registrar
   want_leave: ¿Quieres irte?
-  #Indicator 1
+  #Indicators
+  indicator_1: Gobernanza del Ayuntamiento o Alcaldía, instituciones públicas y ciudadanía
+  indicator_2: Urbanismo, vías, modales, medios de transporte priorizados y movilidad
+  indicator_3: Bibliotecas
+  indicator_4: Salud
+  indicator_5: Cultura, patrimonio, arte, deporte, espiritualidad, diversidad religiosa, ocio y turismo
+  indicator_6: Educación
+  indicator_7: Asociaciones, sindicatos, ONG, proyectos socioculturales y otros actores no tradicionales
+  indicator_8: Medios de comunicación, agencias de comunicación y marketing
+  indicator_9: Inteligencia artificial, startups y canales digitales
+  indicator_10: Seguridad ciudadana
+  indicator_11: Jóvenes, mujeres, negros, indígenas, LGBTQI+ y otros grupos vulnerables
+  indicator_12: Medio ambiente y sostenibilidad
+  indicator_13: Métricas de integración general
+  #Indicator 1 - Gobernanza del Ayuntamiento o Alcaldía, instituciones públicas y ciudadanía
   metric_1: ¿Cuántas leyes y políticas públicas tiene la ciudad con respecto a MIL?
   metric_2: Presupuesto de la alcaldía y porcentaje de él dedicado a temas MIL.
   metric_3: ¿Tiene el Ayuntamiento de la ciudad una política de verificación de datos para combatir la difusión de noticias falsas relacionadas con la ciudad?
@@ -43,7 +57,7 @@ es:
   metric_31: ¿Cuál es la inversión del ayuntamiento en la implementación del uso de la inteligencia artificial en la gestión pública? ¿Qué porcentaje representa en el presupuesto?
   metric_32: ¿Cuál es la inversión del ayuntamiento en la implementación del uso de la inteligencia artificial en la educación universitaria? ¿Qué porcentaje representa en el presupuesto?
   metric_33: ¿Existe algún plan, política o ley para la seguridad y privacidad de los datos de las personas de la ciudad?
-  #Indicator 2
+  #Indicator 2 - Urbanismo, vías, modales, medios de transporte priorizados y movilidad
   metric_34: La ciudad tiene planificada una propuesta de uso creativo del espacio para los distintos vehículos de transporte actuales.
   metric_35: La ciudad tiene planificada una propuesta de uso creativo del espacio para los distintos vehículos de transporte del futuro.
   metric_36: El plan director o propuesta planificada de la ciudad integra orgánicamente los espacios de ocio con la comunidad circundante.
@@ -64,7 +78,7 @@ es:
   metric_51: Cantidad y porcentaje de aplicaciones de movilidad urbana desarrolladas en startups que agregan eficiencia al servicio de transporte público.
   metric_52: Cantidad y porcentaje de soluciones tecnológicas desarrolladas dentro de la ciudad para problemas cotidianos como el embotellamiento o demora de los autobuses, métodos alternativos de pago del transporte (incluso los financiados por el gobierno), entre otros.
   metric_53: ¿Existen proyectos de concienciación vial en la ciudad, por ejemplo, respecto a los límites de velocidad, respeto al peatón, respeto al paso de peatones?
-  #Metrics -Indicator 3 - Bibliotecas
+  #Indicator 3 - Bibliotecas
   metric_54: Número y porcentaje de Bibliotecas en la ciudad que han adoptado los conceptos MIL.
   metric_55: Número de acciones y talleres literarios con autores, enfocados a adolescentes y niños, que enseñan a investigar y encontrar fuentes seguras para la investigación, realizados por Bibliotecas por año.
   metric_56: Número de acciones y talleres con autores, enfocados a mujeres, negros, personas con discapacidad, inmigrantes y otros grupos vulnerables, que enseñan a investigar y encontrar fuentes seguras de investigación, realizados por Bibliotecas al año.
@@ -74,7 +88,7 @@ es:
   metric_60: Cantidad y porcentaje de bibliotecas virtuales que ponen su contenido a disposición de la población de manera gratuita.
   metric_61: Número de acciones que brindan acceso a las Bibliotecas Virtuales de todos los Institutos para la Comunidad (empleados, estudiantes, profesores).
   metric_62: Número de acciones que brindan acceso a las Bibliotecas Virtuales de todos los Institutos para egresados.
-  #Indicator 4
+  #Indicator 4 - Salud
   metric_63: Número y porcentaje de hospitales, clínicas, redes, laboratorios clínicos y de investigación y la industria farmacéutica, así como otras instituciones de salud de la ciudad, que tienen campañas de información de salud preventiva y ofrecen información segura sobre medicamentos y salud, incluidas campañas de vacunación.
   metric_64: Número y porcentaje de hospitales, clínicas, redes e industria farmacéutica, así como otras instituciones de salud de la ciudad que tienen proyectos y realizan acciones de responsabilidad sanitaria y social con poblaciones vulnerables (ancianos, niños, mujeres) y necesitadas en los alrededores.
   metric_65: Número de espacios para la práctica de deportes y actividades físicas enfocados a la salud preventiva que brinda la ciudad.
@@ -118,7 +132,7 @@ es:
   metric_103: Con respecto a la Observación general No. 14 del Comité de Derechos Económicos, Sociales y Culturales de la ONU, ¿se cumple la condición de accesibilidad? En otras palabras, ¿los establecimientos, bienes y servicios de salud garantizan el acceso sin discriminación, especialmente a los sectores más vulnerables y marginados de la población, incluyendo el acceso a la ubicación física, el acceso económico e informativo?
   metric_104: Con respecto a la Observación general No. 14 del Comité de Derechos Económicos, Sociales y Culturales de la ONU, ¿se cumple la condición de aceptabilidad? En otras palabras, ¿los establecimientos, bienes y servicios de salud respetan la ética médica y son culturalmente apropiados, es decir, respetan la cultura, religión de los individuos, minorías, pueblos y comunidades atendidos?
   metric_105: Con respecto a la Observación general No. 14 del Comité de Derechos Económicos, Sociales y Culturales de la ONU, ¿se cumple la condición de calidad? Es decir, ¿se cuenta con personal médico capacitado, medicamentos y equipos hospitalarios científicamente aprobados dentro del período
-  #Indicator 5
+  #Indicator 5 - Cultura, patrimonio, arte, deporte, espiritualidad, diversidad religiosa, ocio y turismo
   metric_106: Cantidad y porcentaje de campañas de comunicación desarrolladas en la ciudad con foco en información sobre bienestar y calidad de vida.
   metric_107: Cantidad y porcentaje de acciones articuladas con escuelas para la exhibición de películas y obras de teatro producidas por moradores.
   metric_108: Número y porcentaje de Museos que se articulan fuera de sus muros, utilizando sus espacios para debatir sobre los medios y el acceso a la información.
@@ -155,42 +169,123 @@ es:
   metric_139: ¿Fomenta el surgimiento de redes que favorezcan la conjugación de la competencia técnica con las competencias éticas e interculturales de diferentes sectores y actores responsables del cuidado de las religiones?
   metric_140: ¿Cuántos eventos se realizan anualmente en la ciudad para celebrar su diversidad cultural y étnica?
   metric_141: ¿Cuántas personas capacitadas en un enfoque de MIL o AMI transdisciplinario, ético y ecuménico para la atención, recepción, mediación y resolución de problemas, conflictos religiosos que tiene la ciudad?
-  #Indicator 6
-
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-
+  #Indicator 6 - Educación
+  metric_142: Cantidad y porcentaje de materias relacionadas con el enfoque MIL y anti fake news están incluidas en el plan de estudios de enseñanza de los estudiantes de la ciudad;
+  metric_143: Cuántas acciones impulsa las escuelas y universidades para incentivar a los estudiantes a utilizar las bibliotecas y leer en medios físicos y digitales;
+  metric_144: Cantidad y porcentaje de acciones en todos los Institutos, Escuelas y Facultades de la ciudad que utilizan sus espacios para debatir sobre los medios y el acceso a la información;
+  metric_145: Número y porcentaje de docentes que recibieron algún tipo de formación o capacitación en MIL y(o) anti fake news;
+  metric_146: Cantidad y porcentaje de startups enfocadas en la educación tiene la ciudad;
+  metric_147: Cantidad y porcentaje de aplicaciones en la ciudad que utilizan por motivos educativos;
+  metric_148: Cantidad y porcentaje de aplicaciones creadas en la ciudad por motivos de educación;
+  metric_149: Cantidad y porcentaje de cursos gratuitos de educación a distancia proporcionados sin costo para los moradores de la ciudad sobre cultura, arte, proyectos socioculturales, gestión de proyectos y temas de AMI
+  metric_150: Número y porcentaje de institutos, escuelas y colegios que se adhieren a las métricas de MIL Cities y que funcionan como ciudades universitarias MIL;
+  metric_151: ¿Existen manuales sobre cómo trabajar y educar a los niños, niñas y adolescentes cuando se trabaja en casa siguiendo el enfoque MIL?
+  metric_152: Cantidad y porcentaje de programas destinados a difundir la producción científica a la comunidad y sociedad.
+  metric_153: ¿Cuántos sistemas de información que trabajan con los datos de los estudiantes y(o) asignaturas de todos los cursos de la ciudad procesados con Inteligencia Artificial con vistas a mejorar la calidad de la docencia y cursos que se ofrecen?
+  metric_154: ¿Existen políticas, estrategias y planes educativos para la promoción de la salud en la ciudad y promover un cambio de la cultura de salud de la ciudad? ¿Qué lugar ocupan dentro del total de otras áreas docentes?
+  metric_155: ¿Cantidad y porcentaje de programas educativos en la enseñanza formal e informal de la ciudad que hacen énfasis en los factores éticos?
+  metric_156: ¿Cantidad y porcentaje de programas educativos en la enseñanza formal e informal de la ciudad que hacen énfasis en el emprendimiento?
+  metric_157: Cantidad y porcentaje de programas educativos en la escuelas, universidades y plataformas de educación formal e informal de la ciudad que están direccionados a educar en MIL a la familia de los alumnos.
+  metric_158: Cantidad y porcentaje de programas educativos en la enseñanza formal e informal de la ciudad que hacen énfasis en los factores género.
+  metric_159: Cantidad y porcentaje de programas educativos en la enseñanza formal e informal de la ciudad que hacen énfasis en la innovación social.
+  metric_160: Cantidad y porcentaje de eventos y competiciones envolviendo a los alumnos de cursos y edades diversas para mostrar las experiencias, enseñamientos y juegos basados en MIL.
+  metric_161: Cantidad y porcentaje de programas educativos en la enseñanza formal e informal de la ciudad que enseñan a trascender las barreras culturales en la comunicación de género, edad, étnicas, discapacitados, ¿con emigrantes y otros grupos vulnerables?
+  #Indicator 7 - Asociaciones, sindicatos, ONG, proyectos socioculturales y otros actores no tradicionales
+  metric_162: Número y porcentaje de sindicatos, gremios y ONGs que se articulan fuera de sus espacios, utilizando espacios públicos y privados para debatir sobre medios y acceso a la información.
+  metric_163: Cantidad y porcentaje de acciones de los sindicatos de maestros discuten sobre el MIL.
+  metric_164: Número y porcentaje de Colegios de Abogados y similares que recibieron algún tipo de capacitación o capacitación en MIL y anti fake news.
+  metric_165: Cantidad y porcentaje de proyectos socioculturales comunitarios en la ciudad universitaria enfocados en el enfoque MIL.
+  metric_166: Cantidad y porcentaje de programas de ONG y otras entidades no tradicionales con jóvenes, mujeres, inmigrantes, negros, indígenas, personas con discapacidad, etc., y otros grupos vulnerables.
+  metric_167: Número de actores no tradicionales en el sistema educativo como ONG, proyectos socioculturales, startups, etc. tiene la ciudad universitaria, involucrada en los procesos educativos.
+  metric_168: Número de estas demandas que ya se han cumplido y soluciones puestas en práctica por año en el sector.
+  metric_169: Número y porcentaje de startups enfocadas en la educación, la cultura y el arte en la ciudad.
+  metric_170: Número y porcentaje de proyectos sociales y comunitarios, profesores, maestros y personas que han recibido algún tipo de capacitación de afrontamiento MIL o fake news.
+  #Indicator 8 - Medios de comunicación, agencias de comunicación y marketing
+  metric_171: Cantidad y porcentaje de medios y agencias de marketing que realizan campañas MIL y anti fake news en la ciudad.
+  metric_172: ¿Cuántos canales de televisión que participan en MIL y campañas anti fake news en la ciudad?
+  metric_173: ¿Cuántas y en qué porciento del total de radios tradicionales participan en MIL y campañas anti fake news?
+  metric_174: ¿Cuántas estaciones de radio por Internet y que porciento representan del total que participan de acciones de MIL y campañas contra las noticias falsas?
+  metric_175: Cantidad y porcentaje de revistas y periódicos impresos que participan en MIL y campañas anti fake news.
+  metric_176: Número y porcentaje de portales, plataformas, sitios y blogs que participan en MIL y campañas anti fake news.
+  metric_177: Número y porcentaje de canales puestos a disposición por la Rectoría para escuchar a la ciudadanía y sus demandas y anti fake news.
+  metric_178: Cantidad y porcentaje de periódicos y revistas de la ciudad que publican artículos sobre programas y debates MIL, así como contra fake news.
+  metric_179: Cantidad y porcentaje de programas de comunicación integrada para medios en línea y fuera de línea. 
+  metric_180: Número y porcentaje de plataformas de noticias sobre cada instituto, escuela o colegio existente.
+  metric_181: Cantidad y porcentaje de programas educativos enfocados en el tema MIL con el objetivo de promover un cambio en la mentalidad de la comunidad.
+  #Indicator 9 - Inteligencia artificial, startups y canales digitales
+  metric_182: Cantidad y porcentaje de tecnologías (Inteligencia Artificial o sistemas de IA, Realidad Virtual y Aumentada) que utilizan datos de la Ciudad y áreas circundantes en función de la salud, la cultura y la educación.
+  metric_183: Cantidad y porcentaje de tecnologías y aplicaciones (sistemas de IA, Realidad Virtual y Aumentada, robots, Big Data, etc.) que se crearon en la ciudad dirigidas a la salud, cultura, educación y la comunidad.
+  metric_184: Número y porcentaje de profesionales en la ciudad, empleados centros de trabajo envueltos en estos temas MIL.
+  metric_185: Cantidad y porcentaje de redes sociales digitales y presenciales que tiene la ciudad preocupada por los temas MIL.
+  metric_186: Número y porcentaje de startups que tienen propósitos MIL en cuanto a cultura, seguridad, salud, recreación, servicios comunitarios
+  metric_187: Número y porcentaje de startups que tienen como objetivo ayudar a personas con discapacidad, adolescentes, personas mayores que moran en la ciudad a convivir en sociedad de forma sostenible.
+  metric_188: La ciudad posee y aplica algún tipo de software o aplicación contra las noticias falsas.
+  metric_189: ¿Los bancos ubicados en la ciudad cuentan con tecnologías para facilitar el acceso a personas con discapacidad física, necesidades especiales y otros grupos vulnerables, como mujeres, negros, jóvenes, etcétera?
+  metric_190: ¿Existen manuales sobre cómo trabajar, desarrollar rutinas y precauciones psicológicas necesarias cuando se trabaja vía Internet, en casa?
+  metric_191: ¿Existe algún plan o estudio que planee utilizar la inteligencia artificial en sistemas de pregrado y posgrado de las universidades de la ciudad?
+  metric_192: ¿Existe algún plan o estudio sobre cómo mejorar el sistema de información de la Universidad, ¿cómo abolir los documentos PDF e implementar métodos para completar la información que faciliten el uso de la ciencia de datos?
+  metric_193: ¿Existen proyectos creados por startups en la ciudad como aplicaciones colaborativas, que involucran la participación comunitaria y ciudadana enfocada en temas como seguridad en ciudad, eventos, entre otros?
+  #Indicator 10 - Seguridad ciudadana 
+  metric_194: Número y porcentaje del total de aplicaciones y programas para garantizar la seguridad de la ciudad, entendido como que haya menos violencia, robos, asaltos etcétera.
+  metric_195: Número de aplicaciones y cámaras (webcam) puestas a disposición por la ciudad para garantizar la seguridad.
+  metric_196: Número de aplicaciones y plataformas que tiene la ciudad para monitorear, prevenir, informar y enfrentar delitos/desastres/accidentes, etcétera.
+  metric_197: Número y porcentaje de personas en la ciudad que están conectadas y utilizan con frecuencia estas aplicaciones para garantizar su seguridad.
+  metric_198: Número y porcentaje de agentes de policía y agentes del orden que recibieron formación e información MIL.
+  metric_199: Número de personas responsables de la seguridad de los accesos de cada escuela, instituto y colegio.
+  metric_200: Número de cámaras de seguridad repartidas por el campus.
+  metric_201: ¿Existe algún proyecto para implementar inteligencia artificial e IoT o Internet de las cosas para garantizar la seguridad de la ciudad, entendida como que haya menos violencia, robos, asaltos, etcétera?
+  metric_202: ¿Existe un plan o estudio sobre cómo implementar Inteligencia Artificial en la iluminación de la ciudad?
+  #Indicator 11 - Jóvenes, mujeres, negros, indígenas, LGBTQ+, migrantes, discapacitados y otros grupos vulnerables
+  metric_203: Cantidad de proyectos, grupos y redes informales de jóvenes, mujeres, negros, indígenas, LGBTQ+ y otros grupos vulnerables, creados por ellos mismos que tiene la ciudad.
+  metric_204: Número y porcentaje de jóvenes mujeres, negros, indígenas, LGBTQ+ y otros grupos vulnerables que participan como líderes en proyectos institucionales y empresas en la ciudad.
+  metric_205: Cantidad y porcentaje de canales de comunicación digital que cuentan con información para jóvenes, mujeres, negros, indígenas, LGBTQ+ y otros grupos vulnerables, elaborada por ellos.
+  metric_206: Cantidad y porcentaje de programas en estaciones de radio y televisión que tienen información para jóvenes, mujeres, negros, indígenas, LGBTQ+ y otros grupos vulnerables y son elaborados por ellos.
+  metric_207: Número y porcentaje de startups dirigidas por jóvenes, mujeres, negros, indígenas, LGBTQ+ y otros grupos vulnerables en la ciudad. 
+  metric_208: Número de servicios de monitoreo del acoso (bulliying) y ciberacoso (cyberbulliiying), así como de apoyo a las personas víctimas de estos procesos. 
+  #Indicator 12 - Medio ambiente y sostenibilidad
+  metric_209: Número de espacios presenciales que tiene la ciudad para discutir temas ecológicos.
+  metric_210: Cantidad y porcentaje de plataformas web que tiene la ciudad para discutir temas ambientales.
+  metric_211: Cantidad y porcentaje de aplicaciones destinadas a resolver problemas ecológicos que posee la ciudad.
+  metric_212: Cantidad y porcentaje de startups con enfoque ecológico propias de la ciudad
+  metric_213: Cantidad y porcentaje de investigaciones con enfoque ecológico tiene la ciudad.
+  metric_214: Cantidad de soluciones ecológicas y la reducción de impactos negativos de la industria y los servicios, como la reducción de la contaminación, ha implementado la ciudad.
+  metric_215: Cantidad de soluciones ecológicas y reductoras de impactos negativos de la industria y los servicios, como la reducción de la contaminación, ¿ha desarrollado y propuesto la ciudad a la sociedad?
+  metric_216: Cantidad y porcentaje de edificios y edificaciones en la ciudad que utilizan materiales ecológicos en su construcción.
+  metric_217: Cantidad y porcentaje de programas y proyectos para reciclar productos y servicios.
+  metric_218: Cantidad y porcentaje de programas y proyectos para la reutilización de productos y servicios.
+  metric_219: Cantidad y porcentaje de los pasos del proceso de reciclaje y recolección de residuos que se monitorean y administran automáticamente o de otra manera.
+  metric_220: La ciudad cuenta con un sistema de inspección para que se cumplan las medidas ambientales legalmente sancionadas.
+  metric_221: Cantidad y porcentaje de fuentes de energía renovable como la eólica, hidráulica, residual u otra energía utilizada por la ciudad.
+  metric_222: La ciudad tiene un plan/proyecto colaborativo para limpiar los ríos que la atraviesan.
+  metric_223: Cantidad y porcentaje de papel gastado en la ciudad.
+  metric_224: ¿Tiene la ciudad objetivos para reducir la producción de residuos? Si es así, ¿cuáles?
+  metric_225: ¿Tiene la ciudad metas para reducir el consumo eléctrico? Si es así, ¿cuáles?
+  metric_226: ¿Tiene la ciudad objetivos para reducir el consumo de papel? Si es así, ¿cuáles?
+  metric_227: ¿Tiene la ciudad objetivos de reducción del consumo de agua? Si es así, ¿cuáles?
+  metric_228: La ciudad tiene o ha creado software y aplicaciones para asegurar su sustentabilidad ambiental, así como sus servicios, industrias y productos (Cantidad).
+  metric_229: Cantidad y porcentaje de fuentes de energía renovable como la eólica, solar, hidroeléctrica, biogás (gas obtenido de la fermentación anaeróbica de residuos orgánicos) u otras que utilice la ciudad.
+  metric_230: Número y porcentaje de localidades de la ciudad que generan algún tipo de energía.
+  metric_231: ¿Se realiza recogida selectiva de basura y en qué porcentaje en la ciudad?
+  metric_232: ¿Cantidad y porcentaje de residuos en la ciudad que se recicla?
+  metric_233: ¿Cómo se gestiona el exceso de energía cuando se produce?
+  metric_234: ¿Se lleva a cabo un seguimiento del uso del agua; en qué porcentaje?
+  metric_235: Cantidad y porcentaje de controles de aire limpio realizados.
+  metric_236: ¿Existe un sistema adecuado para el tratamiento de residuos provocados por tratamientos derivados de epidemias?
+  #Indicator 13 - Métricas de integración general
+  metric_237: (Intensidad de integración con otros procesos/servicios y soluciones, grado de complementariedad dentro del sistema integrado de procesos/servicios y soluciones de la ciudad)
+  metric_238: ¿Conoce la ciudad los desafíos y problemas que enfrenta según sus ciudadanos? ¿En qué porcentaje?
+  metric_239: Cantidad y porcentaje de soluciones innovadoras sostenibles implementadas por la ciudad.
+  metric_240: Cantidad y porcentaje de soluciones innovadoras sostenibles creadas en la ciudad.
+  metric_241: Impacto financiero (Estimación del monto total de Inversión en soluciones MIL realizadas por la ciudad).
+  metric_242: Impacto económico (estimación de la cantidad de recursos financieros que se optimizaron).
+  metric_243: Tasa de aprobación - número de propuestas de soluciones MIL innovadoras para la ciudad contra propuestas aprobadas por órganos competentes. 
+  metric_244: Número de institutos, escuelas y colegios en la ciudad y porcentaje que utilizan el concepto de Comunicación Integrada (Integrando modalidades de Comunicación Institucional, Comercial, Interna y Administrativa).
+  metric_245: Número de institutos, escuelas y universidades de la ciudad y porcentaje que adoptan alguna solución MIL innovadora.
+  metric_246: ¿La identidad visual de Ciudad está alineada con el perfil de una ciudad MIL?
+  metric_247: ¿Existen actualmente recursos tecnológicos capaces de transformar loes espacios urbanos en una ciudad inteligente? De no ser así, ¿podría la asociación con empresas cubrir la necesidad?
+  metric_248: ¿Cantidad y porcentaje de los procesos de gestión y mantenimiento de toda la ciudad que se basan en bases de datos inteligentes?
+  metric_249: ¿Cantidad y porcentaje de todos los servicios ofrecidos en la ciudad que son realizados de forma automática?
+  metric_250: Cantidad y porcentaje de todos los servicios ofrecidos por la ciudad que se integran y complementan entre sí.
+  metric_251: ¿Número y porcentaje de otras ciudades nacionales e internacionales incorporadas a la red de contactos inteligentes de la ciudad analizada? ¿Esta esa ciudad incorporada a la red Mundial de Ciudades MIL de UNESCO?
+  metric_252: Incorporación de la ciudad universitaria a la red de Ciudades MIL nacionales e internacionales
+  metric_253: ¿Está integrada la información producida en los diferentes procesos de gestión y sectores administrativos de la ciudad? ¿Cuál porcentaje?
