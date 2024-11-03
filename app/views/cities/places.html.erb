@@ -10,19 +10,21 @@
           <p class="card-text"><%= library.description %></p>
         </div>
 
-      <ul class="list-group">
-        <% @metrics.each do |metric| %>
-          <li class="list-group-item"><%= metric.name %></li>
-<div class="input-group flex-nowrap">
-  <span class="input-group-text" id="addon-wrapping">Nota: </span>
-  <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="addon-wrapping">
-</div>
-        <% end %>
-      </ul>
+        <ul class="list-group border-0">
+          <% @metrics.each do |metric| %>
+            <li class="list-group-item  border-0 border-bottom p-3"><%= t(:"metric_#{metric.number}") %>
+            <div class="input-group flex-nowrap w-50 pt-2">
+              <span class="input-group-text" id="addon-wrapping">Nota: </span>
+              <input type="text" class="form-control" placeholder="" aria-label="" aria-describedby="addon-wrapping">
+            </div>
+            </li>
+          
+          <% end %>
+        </ul>
     
         <div class="d-grid">
           <% if user_signed_in? %>
-            <%= link_to 'Detalhes', library_path(library), :class => "btn btn-primary m-3" %>
+            <%= link_to 'Salvar', library_path(library), :class => "btn btn-primary m-3" %>
           <% end %>
         </div>
       

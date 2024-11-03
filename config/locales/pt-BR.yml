@@ -237,3 +237,13 @@ pt-BR:
   mil_cities: Cidades MIL
   register: Cadastrar
   want_leave: Deseja sair?
+  #Metrics - Indicator 3 - Bilioteca
+  metric_54: Número e percentual de bibliotecas da cidade que adotaram os conceitos da AMI.
+  metric_55: Número de ações literárias e oficinas com autores, voltadas para adolescentes e crianças, que ensinam como pesquisar e encontrar fontes seguras para pesquisa, realizadas pelas bibliotecas por ano.
+  metric_56: Número de ações e oficinas com autores, voltadas para mulheres, negros, pessoas com deficiência, imigrantes e outros grupos vulneráveis, que ensinam a pesquisar e encontrar fontes seguras de pesquisa, realizadas pelas Bibliotecas por ano.
+  metric_57: Número de ações e oficinas com autores, voltadas para estudantes de graduação, que ensinam a pesquisar e encontrar fontes seguras para pesquisa, realizadas pelas Bibliotecas por ano.
+  metric_58: Quantas acções são promovidas pelas Escolas relacionadas com o Dia da Biblioteca e de incentivo ao seu uso e à leitura em suportes físicos e digitais.
+  metric_59: Número e percentagem de programas centrados na democratização da informação e na criação de bibliotecas virtuais na cidade.
+  metric_60: Número e percentagem de bibliotecas virtuais que disponibilizam gratuitamente os seus conteúdos à população.
+  metric_61: Número de acções que disponibilizam o acesso às Bibliotecas Virtuais de todos os Institutos para a Comunidade (funcionários, alunos, professores).
+  metric_62: Número de acções que disponibilizam o acesso às Bibliotecas Virtuais de todos os Institutos para os licenciados.

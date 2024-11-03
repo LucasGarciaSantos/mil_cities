@@ -31,9 +31,15 @@ class CitiesController < ApplicationController
     redirect_to "#{params[locale]}/cities"
   end
 
+  def show
+    @city = City.find(params[:id])
+    @indicators = Indicator.all.order(:number)
+    @metrics = Metric.all
+  end
+
   def places
     @libraries = Library.all
-    @metrics = Metric.where(indicator_number: 5)
+    @metrics = Metric.where(indicator_number: 3)
   end
 
   private
