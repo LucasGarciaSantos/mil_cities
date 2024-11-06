@@ -1,7 +1,7 @@
 class CitiesController < ApplicationController
 
   def index
-    @cities = City.all.order(:id)
+    @cities = City.where(active: true).order(:name)
   end 
 
   def new
@@ -45,6 +45,6 @@ class CitiesController < ApplicationController
   private
 
   def city_params
-    params.require(:city).permit(:name, :image, :description)
+    params.require(:city).permit(:name, :state, :site, :image, :description)
   end
 end
