@@ -34,7 +34,7 @@ class CitiesController < ApplicationController
   def show
     @city = City.find(params[:id])
     @indicators = Indicator.all.order(:number)
-    @metrics = Metric.all
+    @metrics = Metric.all.where(active: true).order(:number)
   end
 
   def places

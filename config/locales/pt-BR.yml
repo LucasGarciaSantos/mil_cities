@@ -262,6 +262,50 @@ pt-BR:
   metric_8: Número e percentual de programas de formação em AMI oferecidos pela prefeitura ou por outras entidades para mulheres, jovens, imigrantes, negros, indígenas, pessoas com deficiência etc. e outros grupos vulneráveis.
   metric_9: Número e porcentagem de mulheres, negros, migrantes, indígenas, pessoas com deficiência etc. e outros grupos vulneráveis em posições de destaque em cargos políticos e administrativos.
   metric_10: O plano diretor da cidade ou o plano diretor administrado pelo conselho municipal tem entre suas diretrizes tornar-se uma cidade MIL.
+  metric_11: Número e percentagem de órgãos de decisão e gestão participativa na cidade.
+  metric_12: Número e percentagem de projectos transdisciplinares destinados a desenvolver a visão AMI na cidade universitária, envolvendo os departamentos de educação, saúde, cultura, assistência social, ambiente, entre outros.
+  metric_13: O município ou a câmara municipal utiliza o sistema de governação eletrónica.
+  metric_14: O município ou a câmara municipal utiliza o sistema de governação eletrónica, incluindo as métricas da AMI.
+  metric_15: A cidade tem um diagnóstico e mapeamento de suas Barreiras Culturais à Comunicação.
+  metric_16: Número e percentagem de habitantes da cidade envolvidos ativamente em campanhas relacionadas com causas sociais (ecológicas, defesa dos animais, contra o assédio moral e sexual, contra a homofobia e o sexismo, poluição, etc.).
+  metric_17: Número de vigilantes éticos na cidade.
+  metric_18: Número e percentagem de empresas que utilizam a governação empresarial e a conformidade.
+  metric_19: Quantos e qual a percentagem de serviços públicos prestados pelo município estão digitalizados?
+  metric_20: A contratação de empresas para prestação de serviços ao município é efectuada através de concursos transparentes e gratuitos?
+  metric_21: O município tem parcerias com outras cidades ou faz parte de uma associação ou rede nacional ou internacional de cidades?
+  metric_22: A construção de novos edifícios é realizada de forma planeada, seguindo os princípios da AMI e em que percentagem.
+  metric_23: O município tem algum selo, marca ou prémio distintivo que oferece a indivíduos e entidades que se destacam pela gestão inteligente e ética de processos e recursos?
+  metric_24: Número e percentagem de relatórios de gestão que são divulgados à população de forma acessível.
+  metric_25: Existe um mapa de locais onde não há sinal de Wi-Fi.
+  metric_26: Quantas pessoas e percentagem que fazem parte da cidade têm acesso à Internet.
+  metric_27: Qual o valor e o percentual de investimento da prefeitura em pesquisas sobre o uso de inteligência artificial em hotspots como saúde, indústria, serviços, segurança?
+  metric_28: Qual o investimento da câmara municipal na implementação da utilização da inteligência artificial na educação? Qual a percentagem que representa no orçamento?
+  metric_29: qual o investimento da câmara municipal na implementação da utilização de inteligência artificial na segurança pública? que percentagem representa no orçamento?
+  metric_30: Qual o investimento da câmara municipal na implementação da utilização da inteligência artificial na cultura e arte? Que percentagem representa no orçamento?
+  metric_31: Qual o investimento da câmara municipal na implementação da utilização da inteligência artificial na gestão pública? Que percentagem representa no orçamento?
+  metric_32: Qual o investimento da câmara municipal na implementação da utilização da inteligência artificial no ensino universitário? Que percentagem representa no orçamento?
+  metric_33: Existe algum plano, política ou lei para a segurança e privacidade dos dados das pessoas na cidade?
+  #Indicator 2 - Urbanismo, vías, modales, medios de transporte priorizados y movilidad
+  metric_34: A cidade planeou uma proposta de utilização criativa do espaço para os diferentes veículos de transporte do presente.
+  metric_35: A cidade tem uma proposta planejada para o uso criativo do espaço para os diferentes veículos de transporte do futuro.
+  metric_36: O plano diretor ou a proposta planejada da cidade integra organicamente os espaços de lazer com a comunidade do entorno.
+  metric_37: Toda a cidade está adequadamente sinalizada.
+  metric_38: Número e percentagem de quilómetros de ciclovias ou vias para bicicletas na cidade (em percentagem de todas as estradas da cidade).
+  metric_39: Número e percentagem de veículos eléctricos ou veículos que utilizam energias renováveis e não poluentes na cidade.
+  metric_40: Número e percentagem de espaços em autocarros e outras formas de transporte público, bem como em estações de autocarro, metro, táxi, comboio, etc., com informações disponíveis na abordagem MIL da UNESCO
+  metric_41: Número e porcentagem de startups focadas na criação de novos meios de transporte, mobilidade urbana e planejamento viário na cidade.
+  metric_42: Número de iniciativas da cidade que priorizam o transporte público.
+  metric_43: Número e percentagem de pessoas que trabalham/estudam perto de casa, de forma a otimizar as deslocações urbanas, reduzir a pegada ecológica de cada indivíduo na cidade e o tempo gasto no dia para ir e vir de casa para o local de trabalho ou estudo.
+  metric_44: A cidade tem uma proposta planeada para a utilização criativa do espaço para diferentes veículos de transporte individual, tais como carros que utilizam aplicações como a Uber, carros eléctricos partilhados, scooters e bicicletas, para além do carro de combustão interna.
+  metric_45: Número e percentagem de funcionários dos transportes públicos que receberam algum tipo de formação em AMI ou abordagens semelhantes, como a Educacomunicação.
+  metric_46: Metrô, ônibus e outros meios de transporte da cidade transmitem informações sobre a AMI e a luta contra notícias falsas em suas telas, TV e mídia.
+  metric_47: Número e porcentagem de funcionários do transporte público que receberam algum tipo de treinamento sobre a AMI.
+  metric_48: Número e porcentagem de semáforos inteligentes e com webcam na cidade?
+  metric_49: Número e percentagem de lugares de estacionamento informatizados?
+  metric_50: Número de acidentes de viação na cidade?
+  metric_51: Número e percentagem de aplicações de mobilidade urbana desenvolvidas em startups que acrescentam eficiência ao serviço de transportes públicos.
+  metric_52: Número e percentagem de soluções tecnológicas desenvolvidas na cidade para problemas quotidianos como congestionamento ou atrasos nos autocarros, métodos alternativos de pagamento dos transportes (incluindo os financiados pelo governo), entre outros.
+  metric_53: Existem projectos de sensibilização rodoviária na cidade, por exemplo, relativamente a limites de velocidade, respeito pelos peões, respeito pelas passadeiras?
   #Metrics - Indicator 3 - Bilioteca
   metric_54: Número e percentual de bibliotecas da cidade que adotaram os conceitos da AMI.
   metric_55: Número de ações literárias e oficinas com autores, voltadas para adolescentes e crianças, que ensinam como pesquisar e encontrar fontes seguras para pesquisa, realizadas pelas bibliotecas por ano.
@@ -272,3 +316,219 @@ pt-BR:
   metric_60: Número e percentagem de bibliotecas virtuais que disponibilizam gratuitamente os seus conteúdos à população.
   metric_61: Número de acções que disponibilizam o acesso às Bibliotecas Virtuais de todos os Institutos para a Comunidade (funcionários, alunos, professores).
   metric_62: Número de acções que disponibilizam o acesso às Bibliotecas Virtuais de todos os Institutos para os licenciados.
+  #Indicator 4 - Salud
+  metric_63: Número e percentual de hospitais, clínicas, redes, laboratórios clínicos e de pesquisa e indústria farmacêutica, bem como outras instituições de saúde do município, que realizam campanhas preventivas de informação em saúde e fornecem informações seguras sobre medicamentos e saúde, incluindo campanhas de vacinação.
+  metric_64: Número e percentual de hospitais, clínicas, redes e indústria farmacêutica, bem como outras instituições de saúde do município, que possuem projetos e realizam ações de saúde e responsabilidade social com populações vulneráveis (idosos, crianças, mulheres) e carentes do entorno.
+  metric_65: Número de espaços para a prática de esportes e atividades físicas com foco na saúde preventiva disponibilizados pelo município.
+  metric_66: Número e percentagem de espaços/projectos para a prática de desportos e actividades físicas que a cidade universitária disponibiliza gratuitamente.
+  metric_67: Número e percentual de medicamentos que a rede de saúde conveniada disponibiliza gratuitamente para a comunidade.
+  metric_68: Número de startups voltadas para a promoção da saúde na cidade.
+  metric_69: Número de startups focadas em alimentação saudável na cidade.
+  metric_70: Número e porcentagem de profissionais de saúde treinados em AMI ou em uma abordagem que prioriza a saúde preventiva na cidade.
+  metric_71: Número e porcentagem de alimentos, pratos e bebidas produzidos ou servidos na cidade que têm como objetivo ser diversificados e melhorar a saúde.
+  metric_72: Existe um programa, sistema ou Inteligência Artificial (IA) destinado a gerar notícias falsas no sector da saúde.
+  metric_73: Existe um processamento integrado de informação de hospitais, clínicas, redes, laboratórios clínicos e de investigação e da indústria farmacêutica, bem como de outras instituições de saúde ligadas à cidade, sobre doenças e sobretudo sobre epidemias e pandemias.
+  metric_74: Há um levantamento sistemático de dados epidemiológicos das comunidades da cidade.
+  metric_75: Existe um plano anti-crise para conter situações de epidemia e pandemia na cidade.
+  metric_76: Existe um canal de comunicação unificado e integrado entre as instituições de saúde, os serviços de assistência social e os cidadãos residentes na cidade.
+  metric_77: Existe um processamento integrado de informação dos hospitais, clínicas, redes, laboratórios clínicos e de investigação e indústria farmacêutica, bem como de outras instituições de saúde ligadas à cidade e cidades vizinhas.
+  metric_78: Há um mapa de empresas e instituições interessadas em fazer doações ou ações de responsabilidade social para hospitais, clínicas, redes, laboratórios de pesquisa e indústria farmacêutica, além de outras instituições de saúde ligadas à cidade.
+  metric_79: Número e percentual de Inteligência Artificial (IA) e blockchain utilizados para mapear fonte em uso e reuso em hospitais, clínicas, redes, laboratórios de pesquisa e indústria farmacêutica, além de outras instituições de saúde vinculadas à cidade.
+  metric_80: Há planejamento para combate e prevenção epidemiológica no campus e em seu entorno.
+  metric_81: Número e percentual de instituições de pesquisa interligadas na cidade e em outras cidades do país e do mundo que utilizam Inteligência Artificial (IA).
+  metric_82: Número e percentagem de centros de controlo da poluição atmosférica em fábricas pertencentes à cidade.
+  metric_83: Existem manuais e textos com diretrizes de saúde, sistemas de saúde preventiva e curativa que orientam sobre medidas e procedimentos de proteção contra epidemias para profissionais de saúde, comunidades e população do entorno da cidade.
+  metric_84: Existe um canal de comunicação unificado e integrado entre as instituições de saúde vinculadas ao município?
+  metric_85: Existe um canal de comunicação unificado e integrado entre as instituições de saúde vinculadas ao município e a população atendida?
+  metric_86: São realizados programas ou ações de medicina preventiva junto à comunidade e à população do entorno?
+  metric_87: Existem programas ou ações voltadas para o controle de pessoas assintomáticas no contexto de uma epidemia ou pandemia?
+  metric_88: Existem planos ou estudos sobre a utilização de redes neuronais aplicadas ao diagnóstico de doenças?
+  metric_89: Existem manuais e diretrizes, sistemas preventivos de saúde mental e de saúde geral sobre os impactos psicológicos do teletrabalho, do home office, das novas formas de trabalho e do isolamento social?
+  metric_90: Existe um sistema de gestão de resíduos de cuidados de saúde?
+  metric_91: Existe um sistema de medição do nível de poluição atmosférica numa base diária?
+  metric_92: Existe um plano detalhado de cuidados de saúde abrangentes (físicos e psicológicos) para as pessoas infectadas durante e após as epidemias?
+  metric_93: São efectuados inquéritos de informação epidemiológica e estatística junto da população e dos doentes, utilizando recursos, aplicações e outras novas tecnologias de IA?
+  metric_94: Quantos jogos e desportos electrónicos são utilizados para recolher informações e informar a população?
+  metric_95: Número e percentagem de pessoas que têm acesso à Internet e ao sistema de saúde através da Web?
+  metric_96: Número e percentagem de cidadãos e respectivas associações de base ativamente envolvidos na recolha de dados?
+  metric_97: Número de inovações centradas na saúde geradas pela cidade?
+  metric_98: Número de inovações centradas na saúde que utilizam novas tecnologias geradas pela cidade.
+  metric_99: Número e percentagem de comités de bioética na cidade que analisam questões complexas como a aprovação de vacinas e outras investigações no sector da saúde.
+  metric_100: Existe um registo seguro que integra o histórico com toda a informação sociodemográfica, de saúde e estatística de todos os cidadãos.
+  metric_101: A população está envolvida no processo de tomada de decisões sobre questões relacionadas com a saúde a nível comunitário?
+  metric_102: No que diz respeito ao Comentário Geral n.º 14 do Comité dos Direitos Económicos, Sociais e Culturais das Nações Unidas, a condição de disponibilidade está preenchida? Ou seja, existe um número suficiente de instalações, bens e serviços de saúde pública e centros de serviços de saúde, bem como programas, disponíveis para servir as comunidades e os bairros da cidade?
+  metric_103: No que diz respeito ao Comentário Geral n.º 14 do Comité dos Direitos Económicos, Sociais e Culturais das Nações Unidas, a condição de acessibilidade está preenchida? Por outras palavras, as instalações, os bens e os serviços de saúde garantem o acesso sem discriminação, especialmente aos sectores mais vulneráveis e marginalizados da população, incluindo o acesso à localização física e o acesso económico e informativo?
+  metric_104: No que diz respeito ao Comentário Geral n.º 14 do Comité dos Direitos Económicos, Sociais e Culturais das Nações Unidas, a condição de aceitabilidade está preenchida? Por outras palavras, as instalações, os bens e os serviços de saúde respeitam a ética médica e são culturalmente adequados, ou seja, respeitam a cultura e a religião dos indivíduos, das minorias, dos povos e das comunidades servidas?
+  metric_105: No que diz respeito ao Comentário Geral n.º 14 do Comité dos Direitos Económicos, Sociais e Culturais das Nações Unidas, a condição de qualidade está preenchida? Ou seja, está disponível pessoal médico com formação, medicamentos cientificamente aprovados e equipamento hospitalar dentro do período de tempo necessário?
+  metric_106: Número e percentagem de campanhas de comunicação desenvolvidas na cidade com foco na informação sobre bem-estar e qualidade de vida.
+  metric_107: Número e percentual de ações articuladas com escolas para exibição de filmes e peças teatrais produzidos pelos moradores.
+  metric_108: Número e percentual de museus que se articulam fora de seus muros, utilizando seus espaços para discutir mídia e acesso à informação.
+  metric_109: Número e percentagem de acções/programas de exibição de filmes em articulação com escolas para educar os seus alunos e as novas gerações no desenvolvimento de competências AMI.
+  metric_110: Número e percentagem de startups focadas em arte na cidade.
+  metric_111: Número e percentagem de pessoas na cidade que praticam algum tipo de atividade desportiva?
+  metric_112: Número e percentagem de aplicações e sistemas de Inteligência Artificial destinados a utilizar o desporto e a cultura de uma forma ética.
+  metric_113: Número e percentagem de actividades desportivas e culturais promovidas em espaços públicos exteriores com uma abordagem da AMI, de forma a promover a interação entre as pessoas, a apropriação criativa do espaço público e o reforço do vínculo de pertença ao espaço, sem que haja relações monetárias entre elas.
+  metric_114: Número e percentagem de agências municipais com sinalização urbana inteligente, integrada com plataformas digitais, códigos QR e outros.
+  metric_115: A Câmara Municipal, através do seu órgão de preservação, publica uma base de dados na qual justifica e lista os seus bens históricos, artísticos, arquitectónicos e arqueológicos, bem como o seu património imaterial?
+  metric_116: A Câmara Municipal realiza campanhas de comunicação centradas na defesa do Património Cultural para que a Comunidade possa conhecer, valorizar e defender o seu património?
+  metric_117: A cidade possui uma proposta planejada que estabeleça diretrizes para a restauração e requalificação do patrimônio arquitetônico, a fim de incentivar novos usos para edifícios antigos?
+  metric_118: A cidade possui um programa que estabeleça e divulgue, através de uma campanha de comunicação, um calendário e um local para eventos e celebrações culturais, de forma a divulgar o seu Património Imaterial?
+  metric_119: Número e percentual de funcionários que trabalham nessas áreas (cultura, arte, patrimônio, turismo e lazer) que receberam algum tipo de treinamento em AMI.
+  metric_120: A cidade planejou uma proposta para o uso do espaço para promover a cultura de forma criativa e inclusiva.
+  metric_121: Existem políticas públicas para proteger e promover manifestações de espiritualidade ligadas aos heróis da cidade, cuidando da memória histórica e dos lugares onde eles cresceram e nasceram?
+  metric_122: Existem políticas da prefeitura para promover o respeito à religião e à diversidade religiosa?
+  metric_123: Quantos eventos organiza o município todos os anos para promover o respeito pela religião e pela diversidade religiosa?
+  metric_124: Existem políticas municipais para o respeito pelos ateus dentro e fora da Internet?
+  metric_125: Existem leis que protegem a prática ecuménica das diferentes confissões religiosas? Existem políticas públicas que sensibilizam para a importância da valorização da espiritualidade para a saúde individual, colectiva e da cidade?
+  metric_126: A cidade promove o diálogo entre pessoas de diferentes religiões na Internet e em ecossistemas presenciais?
+  metric_127: Quantas escolas estão a ensinar sobre religião de forma ecuménica?
+  metric_128: Existe alguma comissão na cidade que promova a eliminação da barreira cultural à comunicação chamada religiocentrismo (a minha religião é o centro do mundo e as outras são inferiores)?
+  metric_129: Quantos espaços ecuménicos, físicos e digitais, tem a cidade?
+  metric_130: Quantos mecanismos, leis, regulamentos a cidade tem para combater o discurso de ódio religioso e as notícias falsas?
+  metric_131: Esses mecanismos, leis, regulamentos que a cidade possui para combater o discurso de ódio e as notícias falsas de natureza religiosa são postos em prática?
+  metric_132: São permitidos símbolos de todas as religiões em espaços públicos?  
+  metric_133: Existem políticas e medidas em vigor na cidade para preservar e valorizar a história dos povos indígenas?
+  metric_134: O conhecimento religioso de diferentes culturas sobre a cura e o tratamento de doenças que foram previamente aprovadas pela experiência prática ou pela ciência é valorizado e promovido na cidade?
+  metric_135: Quantas cadeiras de conhecimento interdisciplinar e de diálogo entre diferentes áreas do conhecimento religioso existem nas universidades da cidade?  
+  metric_136: A imprensa tradicional e digital promove um diálogo efetivo entre os diferentes sectores urbanos e religiosos?
+  metric_137: Quantas campanhas efetivas existem na cidade para combater as fake news e o discurso de ódio religioso?
+  metric_138: Quantas aplicações e plataformas web existem na cidade para combater as notícias falsas e o discurso de ódio religioso?
+  metric_139: Incentiva o surgimento de redes que favoreçam a combinação de competência técnica com competências éticas e interculturais de diferentes sectores e actores responsáveis pelo cuidado das religiões?
+  metric_140: Quantos eventos são realizados anualmente na cidade para celebrar a sua diversidade cultural e étnica?
+  metric_141: Quantas pessoas são treinadas em uma abordagem transdisciplinar, ética e ecumênica da AMI para o atendimento, o acolhimento, a mediação e a resolução de conflitos religiosos na cidade?
+  #Indicator 6 - Educación
+  metric_142: Número e porcentagem de matérias relacionadas à abordagem da AMI e de notícias antifalsas incluídas no currículo de ensino dos alunos da cidade;
+  metric_143: Quantas ações as escolas e universidades realizam para incentivar os alunos a usar bibliotecas e ler em mídias físicas e digitais;
+  metric_144: Número e percentagem de acções em todos os Institutos, Escolas e Faculdades da cidade que utilizam os seus espaços para discutir os media e o acesso à informação;
+  metric_145: Número e porcentagem de professores que receberam algum tipo de treinamento em AMI e notícias antifalsas
+  metric_146: Número e porcentagem de startups focadas em educação que a cidade possui;
+  metric_147: Número e porcentagem de aplicativos na cidade usados para fins educacionais;
+  metric_148: Número e percentagem de aplicações criadas na cidade para fins educativos;
+  metric_149: Número e percentagem de cursos de educação à distância gratuitos para os habitantes da cidade sobre cultura, artes, projectos socioculturais, gestão de projectos e temas AMI
+  metric_150: Número e porcentagem de institutos, escolas e faculdades que aderem às métricas das Cidades MIL e funcionam como Cidades Universitárias MIL;
+  metric_151: Existem manuais sobre como trabalhar e educar crianças e adolescentes ao trabalhar em casa seguindo a abordagem da AMI?
+  metric_152: Número e porcentagem de programas voltados para a disseminação da produção científica para a comunidade e a sociedade
+  metric_153: Quantos sistemas de informação que trabalham com dados de alunos e/ou disciplinas de todos os cursos da cidade são processados com Inteligência Artificial com o objetivo de melhorar a qualidade do ensino e dos cursos oferecidos?
+  metric_154: Existem políticas, estratégias e planos educacionais para a promoção da saúde na cidade e para promover uma mudança na cultura de saúde da cidade e como eles se posicionam no total de outras áreas de ensino?
+  metric_155: Número e percentagem de programas educativos na educação formal e informal na cidade que dão ênfase a factores éticos?
+  metric_156: Número e percentagem de programas educativos na educação formal e informal na cidade que dão ênfase ao empreendedorismo?
+  metric_157: Número e porcentagem de programas educacionais nas escolas, universidades e plataformas de educação formal e informal da cidade que são voltados para educar a família dos alunos sobre a AMI.
+  metric_158: Número e percentagem de programas educativos na educação formal e informal na cidade que dão ênfase aos factores de género.
+  metric_159: Número e percentagem de programas educativos na educação formal e informal na cidade que dão ênfase à inovação social.
+  metric_160: Número e porcentagem de eventos e competições envolvendo alunos de diversos níveis e idades para mostrar experiências, ensinamentos e jogos baseados na AMI.
+  metric_161: Número e porcentagem de programas educacionais na educação formal e informal da cidade que ensinam como transcender as barreiras culturais na comunicação com grupos de gênero, idade, etnia, deficiência, migrantes e outros grupos vulneráveis?
+  #Indicator 7 - Asociaciones, sindicatos, ONG, proyectos socioculturales y otros actores no tradicionales
+  metric_162: Número e percentual de sindicatos, associações e ONGs que se articulam fora de seus espaços, usando espaços públicos e privados para discutir a mídia e o acesso à informação.
+  metric_163: Número e porcentagem de ações de sindicatos de professores que discutem a AMI.
+  metric_164: Número e percentual de associações de advogados e similares que receberam algum tipo de treinamento ou capacitação sobre a AMI e o combate às notícias falsas.
+  metric_165: Número e porcentagem de projetos socioculturais comunitários na cidade universitária com foco na abordagem da AMI.
+  metric_166: Número e porcentagem de programas de ONGs e outras entidades não tradicionais com jovens, mulheres, imigrantes, negros, indígenas, pessoas com deficiência etc., e outros grupos vulneráveis.
+  metric_167: Número de actores não tradicionais no sistema educativo, tais como ONG, projectos socioculturais, startups, etc. que a cidade universitária possui, envolvidos em processos educativos.
+  metric_168: Número dessas demandas que já foram atendidas e soluções implementadas por ano no setor.
+  metric_169: Número e percentual de startups voltadas para educação, cultura e arte na cidade.
+  metric_170: Número e percentagem de projectos sociais e comunitários, professores, docentes e pessoas que receberam algum tipo de formação sobre a AMI ou notícias falsas.
+  #Indicator 8 - Medios de comunicación, agencias de comunicación y marketing
+  metric_171: Número e percentagem de agências de comunicação social e de marketing que realizam campanhas da AMI e contra notícias falsas na cidade.
+  metric_172: Quantos canais de televisão estão envolvidos em campanhas da AMI e de combate às notícias falsas na cidade?
+  metric_173: Quantas e qual a percentagem do número total de estações de rádio tradicionais que participam em campanhas da AMI e de combate às notícias falsas?
+  metric_174: Quantas estações de rádio na Internet e que percentagem representam do total de estações que participam em acções da AMI e em campanhas contra notícias falsas?
+  metric_175: Número e percentagem de revistas e jornais impressos que participam em acções da AMI e em campanhas contra as notícias falsas
+  metric_176: Número e percentagem de portais, plataformas, sites e blogues que participam em campanhas da AMI e de combate às notícias falsas.
+  metric_177: Número e porcentagem de canais disponibilizados pela Reitoria para ouvir os cidadãos e suas demandas e combater notícias falsas.
+  metric_178: Número e porcentagem de jornais e revistas da cidade que publicam artigos sobre os programas e debates da AMI, bem como sobre o combate às notícias falsas.
+  metric_179: Número e percentagem de programas de comunicação integrados para os meios de comunicação online e offline. 
+  metric_180: Número e porcentagem de plataformas de notícias em cada instituto, escola ou faculdade existente.
+  metric_181: Número e porcentagem de programas educacionais focados na questão da AMI com o objetivo de promover uma mudança na mentalidade da comunidade.
+  #Indicator 9 - Inteligencia artificial, startups y canales digitales
+  metric_182: Número e percentagem de tecnologias (sistemas de Inteligência Artificial ou IA, Realidade Virtual e Aumentada) que utilizam dados da cidade e áreas circundantes para a saúde, cultura e educação.
+  metric_183: Número e percentagem de tecnologias e aplicações (sistemas de IA, Realidade Virtual e Aumentada, robots, Big Data, etc.) que foram criadas na cidade para a saúde, a cultura, a educação e a comunidade.
+  metric_184: Número e porcentagem de profissionais nos locais de trabalho empregados da cidade envolvidos nesses tópicos da AMI.
+  metric_185: Número e porcentagem de redes sociais digitais e presenciais na cidade relacionadas aos assuntos da AMI.
+  metric_186: Número e porcentagem de startups que têm propósitos da AMI em termos de cultura, segurança, saúde, recreação e serviços comunitários.
+  metric_187: Número e porcentagem de startups que têm como objetivo ajudar pessoas com deficiência, adolescentes e idosos que vivem na cidade a conviver na sociedade de forma sustentável.
+  metric_188: A cidade possui e implementa algum tipo de software ou aplicação contra notícias falsas.
+  metric_189: Os bancos da cidade possuem tecnologias para facilitar o acesso de pessoas com deficiência física, necessidades especiais e outros grupos vulneráveis, como mulheres, negros, jovens, etc.?
+  metric_190: Existem manuais de como trabalhar, desenvolver rotinas e cuidados psicológicos necessários ao trabalho via Internet, em casa?
+  metric_191: Existem planos ou estudos sobre como utilizar a inteligência artificial nos sistemas de graduação e pós-graduação das universidades da cidade?
+  metric_192: Existem planos ou estudos sobre como melhorar o sistema de informação da Universidade, como abolir documentos em PDF e implementar métodos para completar a informação que facilitem o uso da ciência de dados?
+  metric_193: Existem projetos criados por startups na cidade como aplicativos colaborativos, envolvendo a participação da comunidade e do cidadão voltados para questões como segurança da cidade, eventos, entre outros?
+  #Indicator 10 - Seguridad ciudadana
+  metric_194: Número e percentagem do total de aplicações e programas para garantir a segurança da cidade, entendida como menos violência, roubos, assaltos, etc.
+  metric_195: Número de aplicações e câmaras (webcam) disponibilizadas pela cidade para garantir a segurança.
+  metric_196: Número de aplicações e plataformas que a cidade dispõe para monitorizar, prevenir, reportar e tratar crimes/desastres/acidentes, etc.
+  metric_197: Número e percentagem de pessoas na cidade que estão ligadas a estas aplicações e as utilizam frequentemente para garantir a sua segurança.
+  metric_198: Número e porcentagem de policiais e agentes da lei que receberam treinamento e informações sobre a AMI.
+  metric_199: Número de pessoas responsáveis pela segurança nas entradas de cada escola, escola secundária e faculdade.
+  metric_200: Número de câmeras de segurança espalhadas pelo campus.
+  metric_201: Há algum projeto de implementação de inteligência artificial e IoT ou Internet das Coisas para garantir a segurança da cidade, entendida como menos violência, roubos, assaltos, etc.?
+  metric_202: Existe algum plano ou estudo de como implementar Inteligência Artificial na iluminação da cidade?
+  #Indicator 11 - Jóvenes, mujeres, negros, indígenas, LGBTQ+, migrantes, discapacitados y otros grupos vulnerables
+  metric_203: Número de projetos de iniciativa própria, grupos e redes informais de jovens, mulheres, negros, indígenas, LGBTQ+ e outros grupos vulneráveis na cidade.
+  metric_204: Número e percentual de jovens mulheres, negros, indígenas, LGBTQ+ e outros grupos vulneráveis participando como líderes em projetos e empreendimentos institucionais na cidade.
+  metric_205: Número e percentual de canais de comunicação digital que possuem informações para jovens, mulheres, negros, indígenas, LGBTQ+ e outros grupos vulneráveis, produzidas por eles.
+  metric_206: Número e percentual de programas em emissoras de rádio e televisão que possuem informações para jovens, mulheres, negros, indígenas, LGBTQ+ e outros grupos vulneráveis e são produzidos por eles.
+  metric_207: Número e percentual de startups geridas por jovens, mulheres, negros, indígenas, LGBTQ+ e outros grupos vulneráveis na cidade. 
+  metric_208: Número de serviços que monitoram o bulliying e o cyberbulliiying, bem como prestam apoio às vítimas de bullying e cyberbullying. 
+  #Indicator 12 - Medio ambiente y sostenibilidad
+  metric_209: Número de espaços presenciais que a cidade tem para discutir questões ambientais.
+  metric_210: Número e percentagem de plataformas Web de que a cidade dispõe para discutir questões ambientais.
+  metric_211: Número e percentagem de candidaturas para a resolução de problemas ambientais na cidade.
+  metric_212: Número e percentagem de startups com foco ecológico na cidade.
+  metric_213: Número e percentagem de investigação centrada no ambiente na cidade.
+  metric_214: Número de soluções verdes e redução dos impactos negativos da indústria e dos serviços, como a redução da poluição, implementadas pela cidade.
+  metric_215: Número de soluções verdes e de redução dos impactos negativos da indústria e dos serviços, tais como a redução da poluição, que a cidade desenvolveu e propôs à sociedade?
+  metric_216: Número e percentagem de edifícios e construções na cidade que utilizam materiais amigos do ambiente na sua construção.
+  metric_217: Número e percentagem de programas e projectos de reciclagem de produtos e serviços.
+  metric_218: Número e percentagem de programas e projectos para a reutilização de produtos e serviços.
+  metric_219: Número e percentagem de etapas do processo de reciclagem e recolha de resíduos que são monitorizadas e geridas automaticamente ou não.
+  metric_220: A cidade dispõe de um sistema de inspeção para fazer cumprir as medidas ambientais legalmente sancionadas.
+  metric_221: Número e percentagem de fontes de energia renováveis, tais como energia eólica, hídrica, de resíduos ou outras, utilizadas pela cidade.
+  metric_222: A cidade tem um plano/projeto de colaboração para limpar os rios que a atravessam.
+  metric_223: Quantidade e percentagem de papel desperdiçado na cidade.
+  metric_224: A cidade tem objectivos para reduzir a produção de resíduos? Se sim, quais?
+  metric_225: A cidade tem objectivos para reduzir o consumo de eletricidade? Em caso afirmativo, quais?
+  metric_226: A cidade tem objectivos para reduzir o consumo de papel? Em caso afirmativo, quais?
+  metric_227: A cidade tem objectivos para reduzir o consumo de água? Em caso afirmativo, quais?
+  metric_228: A cidade tem ou criou software e aplicações para garantir a sua sustentabilidade ambiental, bem como dos seus serviços, indústrias e produtos (Quantidade).
+  metric_229: Número e percentagem de fontes de energia renováveis, tais como eólica, solar, hidroelétrica, biogás (gás obtido a partir da fermentação anaeróbica de resíduos orgânicos) ou outras fontes utilizadas pela cidade.
+  metric_230: Número e percentagem de locais na cidade que geram alguma forma de energia.
+  metric_231: É efectuada recolha selectiva de resíduos na cidade e em que percentagem?
+  metric_232: Número e percentagem de resíduos na cidade que são reciclados?
+  metric_233: Como é gerido o excesso de energia quando esta é produzida?
+  metric_234: O consumo de água é monitorizado; qual a percentagem?
+  metric_235: Número e percentagem de monitorizações de ar limpo realizadas.
+  metric_236: Existe um sistema adequado para o tratamento de resíduos resultantes de tratamentos epidémicos?
+  #Indicator 13 - Métricas de integración general
+  metric_237: (Intensidade da integração com outros processos/serviços e soluções, grau de complementaridade no sistema integrado de processos/serviços e soluções da cidade)
+  metric_238: A cidade compreende os desafios e problemas que enfrenta de acordo com os seus cidadãos? Qual a percentagem?
+  metric_239: Número e percentagem de soluções inovadoras sustentáveis implementadas pela cidade.
+  metric_240: Número e percentagem de soluções inovadoras sustentáveis criadas na cidade.
+  metric_241: Impacto financeiro (montante total estimado de investimento em soluções da AMI feito pela cidade).
+  metric_242: Impacto económico (montante estimado de recursos financeiros que foram optimizados).
+  metric_243: Taxa de aprovação - número de propostas de soluções inovadoras da AMI para a cidade vs. propostas aprovadas pelos órgãos competentes. 
+  metric_244: Número de institutos, escolas e faculdades na cidade e porcentagem que usa o conceito de comunicação integrada (integrando as modalidades de comunicação institucional, comercial, interna e administrativa).
+  metric_245: Número de institutos, escolas e universidades na cidade e a porcentagem que adota uma solução inovadora da AMI.
+  metric_246: A identidade visual da cidade está alinhada ao perfil de uma cidade MIL?
+  metric_247: Existem atualmente recursos tecnológicos capazes de transformar os espaços urbanos em uma cidade inteligente? Se não, parcerias com empresas poderiam suprir essa necessidade?
+  metric_248: Quantos e qual a percentagem de processos de gestão e manutenção em toda a cidade são baseados em bases de dados inteligentes?
+  metric_249: Número e percentagem de todos os serviços oferecidos na cidade que são realizados automaticamente?
+  metric_250: Número e percentagem de todos os serviços oferecidos pela cidade que são integrados e complementares entre si?
+  metric_251: Número e percentagem de outras cidades nacionais e internacionais incorporadas na rede de cidades inteligentes da cidade em análise? A cidade está incorporada na Rede Global de Cidades MIL da UNESCO?
+  metric_252: Incorporação da cidade universitária na rede de cidades MIL nacionais e internacionais
+  metric_253: A informação produzida nos diferentes processos de gestão e setores administrativos da cidade está integrada? Qual a porcentagem?
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+
+  

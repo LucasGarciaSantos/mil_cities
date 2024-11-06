@@ -82,7 +82,3 @@ gem 'popper_js', '~> 2.11.8'
 
 gem 'easy_translate'
 
-gem 'brakeman'
-gem 'rubocop'
-gem 'bundler-audit'
-
