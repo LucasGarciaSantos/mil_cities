@@ -1,5 +1,6 @@
 
-    <div class="col d-flex justify-content-center">
+   <!-- <div class="d-flex justify-content-center"> -->
+    <div>
       <div class="card shadow-lg h-100 m-3">
         <div class="card-header d-flex">
           <h5 class="card-title"><%= @city.name %></h5>
@@ -36,7 +37,7 @@
     <div class="accordion-item">
       <h2 class="accordion-header">
 
-        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target=<%= "#indicator_#{indicator.number}" %> aria-expanded="true" aria-controls=<%= "indicator_#{indicator.number}" %>>
+        <button class="fw-bold accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target=<%= "#indicator_#{indicator.number}" %> aria-expanded="true" aria-controls=<%= "indicator_#{indicator.number}" %>>
             <%= indicator.number %> - <%= t(:"indicator_#{indicator.number}") %> 
             <span class="ms-2 <%= badge_color %>">Nota: <%= @nota_indicador %></span>
 

@@ -38,8 +38,15 @@ class CitiesController < ApplicationController
   end
 
   def places
-    @libraries = Library.all
-    @metrics = Metric.where(indicator_number: 3)
+    @city = City.find(params[:id])
+    @indicators = Indicator.where(number: 3).order(:number)
+    @metrics = Metric.all.where(active: true, indicator_number: 3).order(:number)
+    @cities_scores = CitiesScore.where(city_id: @city.id)
+  end
+
+  def save_scores
+    puts "**********************"
+    puts params
   end
 
   private

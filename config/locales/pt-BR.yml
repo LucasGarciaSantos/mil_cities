@@ -237,6 +237,9 @@ pt-BR:
   mil_cities: Cidades MIL
   register: Cadastrar
   want_leave: Deseja sair?
+  indicators_and_metrics: Indicadores e Métricas
+  evaluate: Avaliar
+  visit: Visitar
   #Indicadores
   indicator_1: Governação da Câmara Municipal, instituições públicas e cidadania
   indicator_2: Planeamento urbano, estradas, modos, meios de transporte prioritários e mobilidade

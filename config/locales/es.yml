@@ -9,6 +9,10 @@ es:
   libraries: Bibliotecas
   register: Registrar
   want_leave: ¿Quieres irte?
+  indicators_and_metrics: Indicadores y Métricas
+  evaluate: Evaluar
+  edit: Editar
+  visit: Visita
   #Indicators
   indicator_1: Gobernanza del Ayuntamiento o Alcaldía, instituciones públicas y ciudadanía
   indicator_2: Urbanismo, vías, modales, medios de transporte priorizados y movilidad

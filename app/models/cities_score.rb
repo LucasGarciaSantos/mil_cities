@@ -1,0 +1,2 @@
+class CitiesScore < ApplicationRecord
+end

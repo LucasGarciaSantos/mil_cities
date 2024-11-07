@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.1].define(version: 2024_11_06_202700) do
+ActiveRecord::Schema[7.1].define(version: 2024_11_07_084858) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "plpgsql"
 
@@ -30,7 +30,20 @@ ActiveRecord::Schema[7.1].define(version: 2024_11_06_202700) do
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
     t.string "site"
-    t.boolean "active", default: false
+    t.boolean "active", default: true
+  end
+
+  create_table "cities_scores", force: :cascade do |t|
+    t.string "unit"
+    t.decimal "score"
+    t.integer "metric_number"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.bigint "city_id"
+    t.bigint "user_id"
+    t.index ["city_id"], name: "index_cities_scores_on_city_id"
+    t.index ["metric_number"], name: "index_cities_scores_on_metric_number", unique: true
+    t.index ["user_id"], name: "index_cities_scores_on_user_id"
   end
 
   create_table "estado", comment: "Unidades Federativas", force: :cascade do |t|
@@ -70,6 +83,7 @@ ActiveRecord::Schema[7.1].define(version: 2024_11_06_202700) do
     t.datetime "updated_at", null: false
     t.boolean "active", default: true
     t.index ["number", "indicator_number"], name: "index_metrics_on_number_and_indicator_number", unique: true
+    t.index ["number"], name: "index_metrics_on_number", unique: true
   end
 
   create_table "pais", comment: "Países e Nações", force: :cascade do |t|
@@ -93,6 +107,9 @@ ActiveRecord::Schema[7.1].define(version: 2024_11_06_202700) do
     t.index ["reset_password_token"], name: "index_users_on_reset_password_token", unique: true
   end
 
+  add_foreign_key "cities_scores", "cities"
+  add_foreign_key "cities_scores", "metrics", column: "metric_number", primary_key: "number"
+  add_foreign_key "cities_scores", "users"
   add_foreign_key "libraries", "cities"
   add_foreign_key "metrics", "indicators", column: "indicator_number", primary_key: "number"
 end

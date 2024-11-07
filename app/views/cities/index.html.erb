@@ -24,10 +24,13 @@
         </div>
     
         <% if user_signed_in? %>
-          <%= link_to 'Editar', edit_city_path(city), :class => "btn btn-outline-primary mb-2 mx-3" %>
-          <%= link_to 'Indicadores e Métricas', city_path(city), :class => "btn btn-outline-primary mb-2 mx-3" %>
-          <%= link_to 'Avaliar', cities_places_path(city), :class => "btn btn-outline-primary mb-2 mx-3" %>
-          <%= link_to 'Adicionar Lugares', city_path(city), :class => "btn btn-outline-primary mb-3 mx-3" %>
+          <%= link_to t(:edit), edit_city_path(city), :class => "btn btn-outline-primary mb-2 mx-3" %>
+          <%= link_to t(:indicators_and_metrics), city_path(city), :class => "btn btn-outline-primary mb-2 mx-3" %>
+          <%= link_to t(:evaluate), cities_places_path(city), :class => "btn btn-outline-primary mb-2 mx-3" %>
+          <%= link_to "#{t(:register)} #{t(:library)}", new_library_path(), :class => "btn btn-outline-primary mb-3 mx-3" %>
+        <% else %>
+          <%= link_to t(:visit), city_path(city), :class => "btn btn-outline-primary mb-3 mx-3" %>
+          <%= link_to t(:indicators_and_metrics), city_path(city), :class => "btn btn-outline-primary mb-2 mx-3" %>
         <% end %>
       </div>
     </div>
