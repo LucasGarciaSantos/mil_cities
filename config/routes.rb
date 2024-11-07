@@ -7,7 +7,7 @@ Rails.application.routes.draw do
     resources :libraries
 
     get "cities/:id/places", to: 'cities#places', as: 'cities_places'
-    #post "cities/save_scores", to: 'cities#save_scores', as: 'cities_save_scores'
+    post "cities/save_scores", to: 'cities#save_scores', as: 'cities_save_scores'
   end
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
