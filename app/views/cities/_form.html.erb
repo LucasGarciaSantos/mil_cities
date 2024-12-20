@@ -2,7 +2,14 @@
   <%= bootstrap_form_for(@city) do |f| %>
     <%= f.text_field :name, label: "Cidade" %>
     <%= f.text_field :state, label: "Estado" %>
-    <%= f.text_field :site, label: "Site"%>
+    <%= f.text_field :site, label: "Site Prefeitura"%>
+    <%= f.text_field :site, label: "Extensão territorial"%>
+    <%= f.text_field :population, label: "População"%>
+    <%= f.text_field :idh, label: "IDH"%>
+    <%= f.text_field :site, label: "Índice Gini"%>
+    <%= f.text_field :pib, label: "PIB"%>
+    <%= f.text_field :master_plan, label: "Link Plano diretor"%>
+    <%= f.text_field :open_data, label: "Link dados abertos"%>
     <%= f.text_field :image, label: "Link da imagem"%>
     <%= f.text_area :description, label: "Descrição", style: "height: 200px" %>
     <%= f.submit "Salvar", class: "btn btn-primary" %>

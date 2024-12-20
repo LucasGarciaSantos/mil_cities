@@ -52,6 +52,6 @@ class CitiesController < ApplicationController
   private
 
   def city_params
-    params.require(:city).permit(:name, :state, :site, :image, :description)
+    params.require(:city).permit(:name, :state, :site, :image, :description, :idh, :pib, :population, :territory, :gini, :master_plan, :open_data)
   end
 end

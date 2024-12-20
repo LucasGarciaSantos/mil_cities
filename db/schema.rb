@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.1].define(version: 2024_11_07_084858) do
+ActiveRecord::Schema[7.1].define(version: 2024_12_20_162641) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "plpgsql"
 
@@ -31,6 +31,13 @@ ActiveRecord::Schema[7.1].define(version: 2024_11_07_084858) do
     t.datetime "updated_at", null: false
     t.string "site"
     t.boolean "active", default: true
+    t.float "idh"
+    t.float "pib"
+    t.float "population"
+    t.float "territory"
+    t.string "gini"
+    t.string "master_plan"
+    t.string "open_data"
   end
 
   create_table "cities_scores", force: :cascade do |t|
