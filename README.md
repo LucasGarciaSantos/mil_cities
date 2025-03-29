@@ -71,6 +71,8 @@ gh auth login (or can use other types of login)
 Link: https://developer.fedoraproject.org/tech/languages/ruby/ruby-installation.html \
 sudo dnf install ruby \
 sudo dnf install @development-tools \
+sudo dnf install rubygem-{irb,rake,rbs,rexml,typeprof,test-unit} ruby-bundled-gems \
+sudo dnf install libyaml-devel \
 sudo dnf install ruby-devel zlib-devel \
 dnf install libpq \
 dnf install libpq-devel \
