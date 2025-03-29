@@ -72,11 +72,7 @@ Link: https://developer.fedoraproject.org/tech/languages/ruby/ruby-installation.
 sudo dnf install ruby \
 sudo dnf install @development-tools \
 sudo dnf install rubygem-{irb,rake,rbs,rexml,typeprof,test-unit} ruby-bundled-gems \
-sudo dnf install libyaml-devel \
-sudo dnf install ruby-devel zlib-devel \
-dnf install libpq \
-dnf install libpq-devel \
-dnf install nodejs
+sudo dnf install -y libyaml-devel ruby-devel zlib-devel gcc-c++ make libpq libpq-devel nodejs
 
 ## Download Mil Cities Project
 git clone https://github.com/LucasGarciaSantos/mil_cities.git
