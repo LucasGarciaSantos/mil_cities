@@ -81,7 +81,7 @@ git clone https://github.com/LucasGarciaSantos/mil_cities.git
 **Install dependencies** \
 bundle install
 
-**Create database** (Remenber to change **host** and **password** in config/database.yml) \
+**Create database** (Remember to change **host** and **password** in config/database.yml) \
 rails db:create \
 This can raise some errors, because we just create de database of development environment, but it is fine.
 
