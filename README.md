@@ -80,7 +80,7 @@ dnf install nodejs
 git clone https://github.com/LucasGarciaSantos/mil_cities.git
 
 ## Inside the directory mil_cities
-**Install dependencies**
+**Install dependencies** \
 bundle install
 
 **Create database** \
