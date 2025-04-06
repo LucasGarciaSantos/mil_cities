@@ -49,7 +49,7 @@ USER rails:rails
 **Link:** https://docs.docker.com/engine/install/fedora/ \
 **Docker**\
 sudo dnf -y install dnf-plugins-core \
-sudo dnf config-manager --add-repo https://download.docker.com/linux/fedora/docker-ce.repo \
+sudo dnf-3 config-manager --add-repo https://download.docker.com/linux/fedora/docker-ce.repo \
 sudo dnf install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin \
 sudo systemctl start docker \
 sudo docker run hello-world
@@ -70,20 +70,18 @@ gh auth login (or can use other types of login)
 ## Install Ruby
 Link: https://developer.fedoraproject.org/tech/languages/ruby/ruby-installation.html \
 sudo dnf install ruby \
-sudo dnf group install "C Development Tools and Libraries"   \
-sudo dnf install ruby-devel zlib-devel \
-dnf install libpq \
-dnf install libpq-devel \
-dnf install nodejs
+sudo dnf install @development-tools \
+sudo dnf install rubygem-{irb,rake,rbs,rexml,typeprof,test-unit} ruby-bundled-gems \
+sudo dnf install -y libyaml-devel ruby-devel zlib-devel gcc-c++ make libpq libpq-devel nodejs
 
 ## Download Mil Cities Project
 git clone https://github.com/LucasGarciaSantos/mil_cities.git
 
 ## Inside the directory mil_cities
-**Install dependencies**
+**Install dependencies** \
 bundle install
 
-**Create database** \
+**Create database** (Remember to change **host** and **password** in config/database.yml) \
 rails db:create \
 This can raise some errors, because we just create de database of development environment, but it is fine.
 
