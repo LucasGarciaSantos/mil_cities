@@ -14,14 +14,6 @@ ActiveRecord::Schema[7.1].define(version: 2024_12_20_162641) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "plpgsql"
 
-  create_table "cidade", force: :cascade do |t|
-    t.string "nome", limit: 120
-    t.integer "uf"
-    t.integer "ibge"
-    t.point "lat_lon"
-    t.integer "cod_tom", limit: 2, default: 0, comment: "Código TOM (SEFAZ)"
-  end
-
   create_table "cities", force: :cascade do |t|
     t.string "name"
     t.string "description"
@@ -51,14 +43,6 @@ ActiveRecord::Schema[7.1].define(version: 2024_12_20_162641) do
     t.index ["city_id"], name: "index_cities_scores_on_city_id"
     t.index ["metric_number"], name: "index_cities_scores_on_metric_number", unique: true
     t.index ["user_id"], name: "index_cities_scores_on_user_id"
-  end
-
-  create_table "estado", comment: "Unidades Federativas", force: :cascade do |t|
-    t.string "nome", limit: 60
-    t.string "uf", limit: 2
-    t.integer "ibge"
-    t.integer "pais"
-    t.json "ddd"
   end
 
   create_table "indicators", force: :cascade do |t|
@@ -91,14 +75,6 @@ ActiveRecord::Schema[7.1].define(version: 2024_12_20_162641) do
     t.boolean "active", default: true
     t.index ["number", "indicator_number"], name: "index_metrics_on_number_and_indicator_number", unique: true
     t.index ["number"], name: "index_metrics_on_number", unique: true
-  end
-
-  create_table "pais", comment: "Países e Nações", force: :cascade do |t|
-    t.string "nome", limit: 60
-    t.string "nome_pt", limit: 60
-    t.string "sigla", limit: 2, comment: "ISO 3166-1 Alpha2"
-    t.integer "bacen"
-    t.integer "ddi"
   end
 
   create_table "users", force: :cascade do |t|

@@ -1,0 +1,416 @@
+it:
+  activerecord:
+    errors:
+      messages:
+        record_invalid: 'La validazione non è riuscita: %{errors}'
+        restrict_dependent_destroy:
+          has_one: 'Impossibile eliminare il record poiché esiste un %{record} dipendente'
+          has_many: 'Impossibile eliminare il record poiché esistono %{record} dipendenti'
+  date:
+    abbr_day_names:
+    - dom
+    - lun
+    - mar
+    - mer
+    - gio
+    - ven
+    - sab
+    abbr_month_names:
+    -
+    - gen
+    - feb
+    - mar
+    - apr
+    - mag
+    - giu
+    - lug
+    - ago
+    - set
+    - ott
+    - nov
+    - dic
+    day_names:
+    - domenica
+    - lunedì
+    - martedì
+    - mercoledì
+    - giovedì
+    - venerdì
+    - sabato
+    formats:
+      default: "%d/%m/%Y"
+      long: "%d %B %Y"
+      short: "%d %B"
+    month_names:
+    -
+    - gennaio
+    - febbraio
+    - marzo
+    - aprile
+    - maggio
+    - giugno
+    - luglio
+    - agosto
+    - settembre
+    - ottobre
+    - novembre
+    - dicembre
+    order:
+    - :day
+    - :month
+    - :year
+  datetime:
+    distance_in_words:
+      about_x_hours:
+        one: circa %{count} ora
+        other: circa %{count} ore
+      about_x_months:
+        one: circa %{count} mese
+        other: circa %{count} mesi
+      about_x_years:
+        one: circa %{count} anno
+        other: circa %{count} anni
+      almost_x_years:
+        one: quasi %{count} anno
+        other: quasi %{count} anni
+      half_a_minute: mezzo minuto
+      less_than_x_seconds:
+        one: meno di %{count} secondo
+        other: meno di %{count} secondi
+      less_than_x_minutes:
+        one: meno di un minuto
+        other: meno di %{count} minuti
+      over_x_years:
+        one: più di %{count} anno
+        other: più di %{count} anni
+      x_seconds:
+        one: "%{count} secondo"
+        other: "%{count} secondi"
+      x_minutes:
+        one: "%{count} minuto"
+        other: "%{count} minuti"
+      x_days:
+        one: "%{count} giorno"
+        other: "%{count} giorni"
+      x_months:
+        one: "%{count} mese"
+        other: "%{count} mesi"
+      x_years:
+        one: "%{count} anno"
+        other: "%{count} anni"
+    prompts:
+      second: Secondo
+      minute: Minuto
+      hour: Ora
+      day: Giorno
+      month: Mese
+      year: Anno
+  errors:
+    format: "%{attribute} %{message}"
+    messages:
+      accepted: deve essere accettato
+      blank: non può essere vuoto
+      confirmation: non corrisponde a %{attribute}
+      empty: non può essere vuoto
+      equal_to: deve essere uguale a %{count}
+      even: deve essere pari
+      exclusion: non è disponibile
+      greater_than: deve essere maggiore di %{count}
+      greater_than_or_equal_to: deve essere maggiore o uguale a %{count}
+      in: deve essere in %{count}
+      inclusion: non è incluso nella lista
+      invalid: non è valido
+      less_than: deve essere minore di %{count}
+      less_than_or_equal_to: deve essere minore o uguale a %{count}
+      model_invalid: 'La validazione non è riuscita: %{errors}'
+      not_a_number: non è un numero
+      not_an_integer: non è un numero intero
+      odd: deve essere dispari
+      other_than: deve essere diverso da %{count}
+      present: deve essere vuoto
+      required: è obbligatorio
+      taken: è già in uso
+      too_long:
+        one: 'è troppo lungo (massimo: %{count} carattere)'
+        other: 'è troppo lungo (massimo: %{count} caratteri)'
+      too_short:
+        one: 'è troppo corto (minimo: %{count} carattere)'
+        other: 'è troppo corto (minimo: %{count} caratteri)'
+      wrong_length:
+        one: 'non ha la lunghezza prevista (%{count} carattere)'
+        other: 'non ha la lunghezza prevista (%{count} caratteri)'
+    template:
+      body: 'Si prega di controllare i seguenti campi:'
+      header:
+        one: 'Impossibile salvare %{model}: %{count} errore'
+        other: 'Impossibile salvare %{model}: %{count} errori'
+  helpers:
+    select:
+      prompt: 'Si prega di selezionare'
+    submit:
+      create: 'Crea %{model}'
+      submit: 'Salva %{model}'
+      update: 'Aggiorna %{model}'
+  number:
+    currency:
+      format:
+        delimiter: "."
+        format: "%u %n"
+        precision: 2
+        separator: ","
+        significant: false
+        strip_insignificant_zeros: false
+        unit: '€'
+    format:
+      delimiter: "."
+      precision: 3
+      round_mode: default
+      separator: ","
+      significant: false
+      strip_insignificant_zeros: false
+    human:
+      decimal_units:
+        format: "%n %u"
+        units:
+          billion:
+            one: miliardo
+            other: miliardi
+          million:
+            one: milione
+            other: milioni
+          quadrillion:
+            one: quadrilione
+            other: quadrilioni
+          thousand: migliaia
+          trillion:
+            one: trilione
+            other: trilioni
+          unit: ''
+      format:
+        delimiter: ''
+        precision: 3
+        significant: true
+        strip_insignificant_zeros: true
+      storage_units:
+        format: "%n %u"
+        units:
+          byte:
+            one: Byte
+            other: Bytes
+          eb: EB
+          gb: GB
+          kb: KB
+          mb: MB
+          pb: PB
+          tb: TB
+    percentage:
+      format:
+        delimiter: "."
+        format: "%n%"
+    precision:
+      format:
+        delimiter: "."
+  support:
+    array:
+      last_word_connector: " e "
+      two_words_connector: " e "
+      words_connector: ", "
+  time:
+    am: am
+    formats:
+      default: "%a, %d %B %Y, %H:%M:%S %z"
+      long: "%d %B %Y, %H:%M"
+      short: "%d %B, %H:%M"
+    pm: pm
+  
+  # Traduzione degli elementi del sito - Città MIL
+  # Gli elementi precedenti sono la traduzione predefinita degli elementi Rails
+  # tratto dal sito: https://raw.githubusercontent.com/svenfuchs/rails-i18n/master/rails/locale/pt-BR.yml
+  cities: Città
+  city: Città
+  contact: Contatto
+  edit: Modifica
+  languages: Lingue
+  library: Biblioteca
+  libraries: Biblioteche
+  mil_alliance_description: "L'iniziativa \"Città con alfabetizzazione mediatica e informativa\" (Città MIL) è stata concepita in occasione della Settimana globale dell'alfabetizzazione mediatica e informativa (MIL) 2018, celebrata con il tema \"Città MIL: Voci, potere e agenti di cambiamento\". Il Quadro globale per le città AMI è stato deliberato e successivamente adottato da oltre 300 partecipanti alla Conferenza speciale della Settimana globale AMI 2018 a Kaunas, in Lituania. Il dialogo su come diventare una \"Città AMI\" è in corso di avvio con diverse città."
+  mil_cities: Città MIL
+  register: Registrati
+  want_leave: Vuoi uscire?
+  indicators_and_metrics: Indicatori e metriche
+  evaluate: Valuta
+  visit: Visita
+  #Indicatori
+  indicator_1: Governance del consiglio comunale, istituzioni pubbliche e cittadinanza
+  indicator_2: Pianificazione urbana, strade, modalità, mezzi di trasporto prioritari e mobilità
+  indicator_3: Biblioteche
+  indicator_4: Salute
+  indicator_5: Cultura, patrimonio, arte, sport, spiritualità, diversità religiosa, tempo libero e turismo
+  indicator_6: Istruzione
+  indicator_7: Associazioni, sindacati, ONG, progetti socioculturali e altri agenti non tradizionali
+  indicator_8: Media, agenzie di comunicazione e marketing
+  indicator_9: Intelligenza artificiale, start-up e canali digitali
+  indicator_10: Sicurezza dei cittadini
+  indicator_11: Giovani, donne, neri, indigeni, LGBTQI+ e altri gruppi vulnerabili
+  indicator_12: Ambiente e sostenibilità
+  indicator_13: Metriche di integrazione globale
+  #Indicatore 1
+  metric_1: Quante leggi e politiche pubbliche ha la città in relazione all'AMI?
+  metric_2: Bilancio del comune e percentuale dedicata alle questioni AMI.
+  metric_3: Il comune ha una politica di verifica dei fatti per combattere la diffusione di notizie false relative alla città?
+  metric_4: Il consiglio comunale organizza eventi legati alla Settimana globale AMI.
+  metric_5: Il consiglio comunale pubblica mappe di accesso alle informazioni nei luoghi pubblici (quantità).
+  metric_6: Il comune ha un programma o un progetto con l'obiettivo di articolare e migliorare le azioni locali relative all'AMI, al fine di integrarle e renderle accessibili a tutti i cittadini.
+  metric_7: Quantità e percentuale sufficienti di nuovi servizi in città per soddisfare i requisiti di una città con AMI.
+  metric_8: Numero e percentuale di programmi di formazione AMI offerti dal comune o da altre entità a donne, giovani, immigrati, neri, indigeni, persone con disabilità ecc. e altri gruppi vulnerabili.
+  metric_9: Numero e percentuale di donne, neri, migranti, indigeni, persone con disabilità ecc. e altri gruppi vulnerabili in posizioni di rilievo in cariche politiche e amministrative.
+  metric_10: Il piano regolatore della città o il piano regolatore gestito dal consiglio comunale ha tra le sue linee guida diventare una città MIL.
+  metric_11: Numero e percentuale di organi decisionali e di gestione partecipativa in città.
+  metric_12: Numero e percentuale di progetti transdisciplinari volti a sviluppare la visione AMI nella città universitaria, coinvolgendo i dipartimenti di istruzione, salute, cultura, assistenza sociale, ambiente, tra gli altri.
+  metric_13: Il comune o il consiglio comunale utilizza il sistema di governance elettronica.
+  metric_14: Il comune o il consiglio comunale utilizza il sistema di governance elettronica, comprese le metriche AMI.
+  metric_15: La città ha una diagnosi e una mappatura delle sue barriere culturali alla comunicazione.
+  metric_16: Numero e percentuale di abitanti della città attivamente coinvolti in campagne legate a cause sociali (ecologiche, difesa degli animali, contro le molestie morali e sessuali, contro l'omofobia e il sessismo, l'inquinamento, ecc.).
+  metric_17: Numero di vigilanti etici in città.
+  metric_18: Numero e percentuale di aziende che utilizzano la governance aziendale e la conformità.
+  metric_19: Quanti e quale percentuale di servizi pubblici forniti dal comune sono digitalizzati?
+  metric_20: L'assunzione di aziende per la fornitura di servizi al comune avviene tramite gare trasparenti e gratuite?
+  metric_21: Il comune ha partnership con altre città o fa parte di un'associazione o rete nazionale o internazionale di città?
+  metric_22: La costruzione di nuovi edifici avviene in modo pianificato, seguendo i principi AMI e in quale percentuale.
+  metric_23: Il comune ha qualche sigillo, marchio o premio distintivo che offre a individui ed enti che si distinguono per la gestione intelligente ed etica di processi e risorse?
+  metric_24: Numero e percentuale di rapporti di gestione che vengono divulgati alla popolazione in modo accessibile.
+  metric_25: Esiste una mappa dei luoghi in cui non c'è segnale Wi-Fi.
+  metric_26: Quante persone e quale percentuale che fanno parte della città hanno accesso a Internet.
+  metric_27: Qual è l'importo e la percentuale di investimenti del comune in ricerche sull'uso dell'intelligenza artificiale in hotspot come salute, industria, servizi, sicurezza?
+  metric_28: Qual è l'investimento del consiglio comunale nell'implementazione dell'uso dell'intelligenza artificiale nell'istruzione? Quale percentuale rappresenta nel bilancio?
+  metric_29: qual è l'investimento del consiglio comunale nell'implementazione dell'uso dell'intelligenza artificiale nella sicurezza pubblica? quale percentuale rappresenta nel bilancio?
+  metric_30: Qual è l'investimento del consiglio comunale nell'implementazione dell'uso dell'intelligenza artificiale nella cultura e nell'arte? Quale percentuale rappresenta nel bilancio?
+  metric_31: Qual è l'investimento del consiglio comunale nell'implementazione dell'uso dell'intelligenza artificiale nella gestione pubblica? Quale percentuale rappresenta nel bilancio?
+  metric_32: Qual è l'investimento del consiglio comunale nell'implementazione dell'uso dell'intelligenza artificiale nell'istruzione universitaria? Quale percentuale rappresenta nel bilancio?
+  metric_33: Esiste un piano, una politica o una legge per la sicurezza e la privacy dei dati delle persone in città?
+  #Indicatore 2 - Urbanistica, strade, modali, mezzi di trasporto prioritari e mobilità
+  metric_34: La città ha pianificato una proposta di utilizzo creativo dello spazio per i diversi veicoli di trasporto del presente.
+  metric_35: La città ha una proposta pianificata per l'uso creativo dello spazio per i diversi veicoli di trasporto del futuro.
+  metric_36: Il piano regolatore o la proposta pianificata della città integra organicamente gli spazi per il tempo libero con la comunità circostante.
+  metric_37: L'intera città è adeguatamente segnalata.
+  metric_38: Numero e percentuale di chilometri di piste ciclabili o vie per biciclette in città (in percentuale di tutte le strade della città).
+  metric_39: Numero e percentuale di veicoli elettrici o veicoli che utilizzano energie rinnovabili e non inquinanti in città.
+  metric_40: Numero e percentuale di spazi in autobus e altre forme di trasporto pubblico, nonché in stazioni di autobus, metropolitana, taxi, treno, ecc., con informazioni disponibili nell'approccio MIL dell'UNESCO.
+  metric_41: Numero e percentuale di start-up focalizzate sulla creazione di nuovi mezzi di trasporto, mobilità urbana e pianificazione stradale in città.
+  metric_42: Numero di iniziative della città che danno priorità al trasporto pubblico.
+  metric_43: Numero e percentuale di persone che lavorano/studiano vicino a casa, al fine di ottimizzare gli spostamenti urbani, ridurre l'impronta ecologica di ogni individuo in città e il tempo impiegato nella giornata per andare e venire da casa al luogo di lavoro o di studio.
+  metric_44: La città ha una proposta pianificata per l'utilizzo creativo dello spazio per diversi veicoli di trasporto individuali, come auto che utilizzano applicazioni come Uber, auto elettriche condivise, scooter e biciclette, oltre all'auto a combustione interna.
+  metric_45: Numero e percentuale di dipendenti dei trasporti pubblici che hanno ricevuto qualche tipo di formazione in AMI o approcci simili, come l'Educacomunicazione.
+  metric_46: Metropolitana, autobus e altri mezzi di trasporto della città trasmettono informazioni sull'AMI e sulla lotta alle notizie false sui loro schermi, TV e media.
+  metric_47: Numero e percentuale di dipendenti dei trasporti pubblici che hanno ricevuto qualche tipo di formazione sull'AMI.
+  metric_48: Numero e percentuale di semafori intelligenti e con webcam in città?
+  metric_49: Numero e percentuale di parcheggi computerizzati?
+  metric_50: Numero di incidenti stradali in città?
+  metric_51: Numero e percentuale di applicazioni di mobilità urbana sviluppate in start-up che aggiungono efficienza al servizio di trasporto pubblico.
+  metric_52: Numero e percentuale di soluzioni tecnologiche sviluppate in città per problemi quotidiani come ingorghi o ritardi negli autobus, metodi alternativi di pagamento dei trasporti (compresi quelli finanziati dal governo), tra gli altri.
+  metric_53: Esistono progetti di sensibilizzazione stradale in città, ad esempio, relativi ai limiti di velocità, al rispetto dei pedoni, al rispetto degli attraversamenti pedonali?
+  #Metriche - Indicatore 3 - Biblioteca
+  metric_54: Numero e percentuale di biblioteche della città che hanno adottato i concetti dell'AMI.
+  metric_55: Numero di azioni letterarie e laboratori con autori, rivolti ad adolescenti e bambini, che insegnano come cercare e trovare fonti sicure per la ricerca, realizzate dalle biblioteche all'anno.
+  metric_56: Numero di azioni e laboratori con autori, rivolti a donne, neri, persone con disabilità, immigrati e altri gruppi vulnerabili, che insegnano a cercare e trovare fonti sicure di ricerca, realizzate dalle Biblioteche all'anno.
+  metric_57: Numero di azioni e laboratori con autori, rivolti a studenti universitari, che insegnano a cercare e trovare fonti sicure per la ricerca, realizzate dalle Biblioteche all'anno.
+  metric_58: Quante azioni sono promosse dalle Scuole legate alla Giornata della Biblioteca e di incentivo al suo utilizzo e alla lettura su supporti fisici e digitali.
+  metric_59: Numero e percentuale di programmi incentrati sulla democratizzazione dell'informazione e sulla creazione di biblioteche virtuali in città.
+  metric_60: Numero e percentuale di biblioteche virtuali che mettono a disposizione gratuitamente i loro contenuti alla popolazione.
+  metric_61: Numero di azioni che mettono a disposizione l'accesso alle Biblioteche Virtuali di tutti gli Istituti per la Comunità (dipendenti, studenti, insegnanti).
+  metric_62: Numero di azioni che mettono a disposizione l'accesso alle Biblioteche Virtuali di tutti gli Istituti per i laureati.
+  #Indicatore 4 - Salute
+  metric_63: Numero e percentuale di ospedali, cliniche, reti, laboratori clinici e di ricerca e industria farmaceutica, nonché altre istituzioni sanitarie del comune, che realizzano campagne preventive di informazione sanitaria e forniscono informazioni sicure su farmaci e salute, comprese le campagne di vaccinazione.
+  metric_64: Numero e percentuale di ospedali, cliniche, reti e industria farmaceutica, nonché altre istituzioni sanitarie del comune, che hanno progetti e realizzano azioni di salute e responsabilità sociale con popolazioni vulnerabili (anziani, bambini, donne) e indigenti della zona.
+  metric_65: Numero di spazi per la pratica di sport e attività fisiche con focus sulla salute preventiva messi a disposizione dal comune.
+  metric_66: Numero e percentuale di spazi/progetti per la pratica di sport e attività fisiche che la città universitaria mette a disposizione gratuitamente.
+  metric_67: Numero e percentuale di farmaci che la rete sanitaria convenzionata mette a disposizione gratuitamente per la comunità.
+  metric_68: Numero di start-up focalizzate sulla promozione della salute in città.
+  metric_69: Numero di start-up focalizzate sull'alimentazione sana in città.
+  metric_70: Numero e percentuale di operatori sanitari formati in AMI o in un approccio che dà priorità alla salute preventiva in città.
+  metric_71: Numero e percentuale di alimenti, piatti e bevande prodotti o serviti in città che hanno l'obiettivo di essere diversificati e migliorare la salute.
+  metric_72: Esiste un programma, un sistema o un'Intelligenza Artificiale (IA) volto a generare notizie false nel settore sanitario.
+  metric_73: Esiste un'elaborazione integrata di informazioni di ospedali, cliniche, reti, laboratori clinici e di ricerca e industria farmaceutica, nonché di altre istituzioni sanitarie legate alla città, su malattie e soprattutto su epidemie e pandemie.
+  metric_74: C'è un rilevamento sistematico di dati epidemiologici delle comunità della città.
+  metric_75: Esiste un piano anti-crisi per contenere situazioni di epidemia e pandemia in città.
+  metric_76: Esiste un canale di comunicazione unificato e integrato tra le istituzioni sanitarie, i servizi di assistenza sociale e i cittadini residenti in città.
+  metric_77: Esiste un'elaborazione integrata di informazioni degli ospedali, cliniche, reti, laboratori clinici e di ricerca e industria farmaceutica, nonché di altre istituzioni sanitarie legate alla città e alle città vicine.
+  metric_78: C'è una mappa di aziende e istituzioni interessate a fare donazioni o azioni di responsabilità sociale per ospedali, cliniche, reti, laboratori di ricerca e industria farmaceutica, oltre ad altre istituzioni sanitarie legate alla città.
+  metric_79: Numero e percentuale di Intelligenza Artificiale (IA) e blockchain utilizzati per mappare le fonti in uso e riuso in ospedali, cliniche, reti, laboratori di ricerca e industria farmaceutica, oltre ad altre istituzioni sanitarie legate alla città.
+  metric_80: C'è una pianificazione per la lotta e la prevenzione epidemiologica nel campus e nei suoi dintorni.
+  metric_81: Numero e percentuale di istituzioni di ricerca interconnesse in città e in altre città del paese e del mondo che utilizzano l'Intelligenza Artificiale (IA).
+  metric_82: Numero e percentuale di centri di controllo dell'inquinamento atmosferico nelle fabbriche appartenenti alla città.
+  metric_83: Esistono manuali e testi con linee guida sanitarie, sistemi di salute preventiva e curativa che forniscono orientamenti su misure e procedure di protezione contro le epidemie per operatori sanitari, comunità e popolazione circostante la città.
+  metric_84: Esiste un canale di comunicazione unificato e integrato tra le istituzioni sanitarie legate al comune?
+  metric_85: Esiste un canale di comunicazione unificato e integrato tra le istituzioni sanitarie legate al comune e la popolazione assistita?
+  metric_86: Vengono realizzati programmi o azioni di medicina preventiva insieme alla comunità e alla popolazione circostante?
+  metric_87: Esistono programmi o azioni volti al controllo delle persone asintomatiche nel contesto di un'epidemia o pandemia?
+  metric_88: Esistono piani o studi sull'utilizzo di reti neurali applicate alla diagnosi di malattie?
+  metric_89: Esistono manuali e linee guida, sistemi preventivi di salute mentale e di salute generale sugli impatti psicologici del telelavoro, dell'home office, delle nuove forme di lavoro e dell'isolamento sociale?
+  metric_90: Esiste un sistema di gestione dei rifiuti sanitari?
+  metric_91: Esiste un sistema di misurazione del livello di inquinamento atmosferico su base giornaliera?
+  metric_92: Esiste un piano dettagliato di assistenza sanitaria completa (fisica e psicologica) per le persone infettate durante e dopo le epidemie?
+  metric_93: Vengono effettuate indagini di informazione epidemiologica e statistica presso la popolazione e i malati, utilizzando risorse, applicazioni e altre nuove tecnologie di IA?
+  metric_94: Quanti giochi e sport elettronici vengono utilizzati per raccogliere informazioni e informare la popolazione?
+  metric_95: Numero e percentuale di persone che hanno accesso a Internet e al sistema sanitario tramite il Web?
+  metric_96: Numero e percentuale di cittadini e delle rispettive associazioni di base attivamente coinvolti nella raccolta dati?
+  metric_97: Numero di innovazioni incentrate sulla salute generate dalla città?
+  metric_98: Numero di innovazioni incentrate sulla salute che utilizzano nuove tecnologie generate dalla città.
+  metric_99: Numero e percentuale di comitati di bioetica in città che analizzano questioni complesse come l'approvazione di vaccini e altre ricerche nel settore sanitario.
+  metric_100: Esiste un registro sicuro che integra la storia con tutte le informazioni sociodemografiche, sanitarie e statistiche di tutti i cittadini.
+  metric_101: La popolazione è coinvolta nel processo decisionale su questioni relative alla salute a livello comunitario?
+  metric_102: Per quanto riguarda il Commento Generale n. 14 del Comitato dei Diritti Economici, Sociali e Culturali delle Nazioni Unite, la condizione di disponibilità è soddisfatta? In altre parole, esiste un numero sufficiente di strutture, beni e servizi di salute pubblica e centri di servizi sanitari, nonché programmi, disponibili per servire le comunità e i quartieri della città?
+  metric_103: Per quanto riguarda il Commento Generale n. 14 del Comitato dei Diritti Economici, Sociali e Culturali delle Nazioni Unite, la condizione di accessibilità è soddisfatta? In altre parole, le strutture, i beni e i servizi sanitari garantiscono l'accesso senza discriminazione, soprattutto ai settori più vulnerabili ed emarginati della popolazione, compreso l'accesso alla posizione fisica e l'accesso economico e informativo?
+  metric_104: Per quanto riguarda il Commento Generale n. 14 del Comitato dei Diritti Economici, Sociali e Culturali delle Nazioni Unite, la condizione di accettabilità è soddisfatta? In altre parole, le strutture, i beni e i servizi sanitari rispettano l'etica medica e sono culturalmente adeguati, cioè rispettano la cultura e la religione degli individui, delle minoranze, dei popoli e delle comunità servite?
+  metric_105: Per quanto riguarda il Commento Generale n. 14 del Comitato dei Diritti Economici, Sociali e Culturali delle Nazioni Unite, la condizione di qualità è soddisfatta? In altre parole, è disponibile personale medico qualificato, farmaci scientificamente approvati e attrezzature ospedaliere entro il periodo di tempo necessario?
+  metric_106: Numero e percentuale di campagne di comunicazione sviluppate in città con focus sull'informazione su benessere e qualità della vita.
+  metric_107: Numero e percentuale di azioni articolate con le scuole per la proiezione di film e rappresentazioni teatrali prodotte dai residenti.
+  metric_108: Numero e percentuale di musei che si articolano al di fuori delle loro mura, utilizzando i loro spazi per discutere di media e accesso alle informazioni.
+  metric_109: Numero e percentuale di azioni/programmi di proiezione di film in articolazione con le scuole per educare i loro studenti e le nuove generazioni allo sviluppo di competenze AMI.
+  metric_110: Numero e percentuale di start-up focalizzate sull'arte in città.
+  metric_111: Numero e percentuale di persone in città che praticano qualche tipo di attività sportiva?
+  metric_112: Numero e percentuale di applicazioni e sistemi di Intelligenza Artificiale volti a utilizzare lo sport e la cultura in modo etico.
+  metric_113: Numero e percentuale di attività sportive e culturali promosse in spazi pubblici esterni con un approccio AMI, al fine di promuovere l'interazione tra le persone, l'appropriazione creativa dello spazio pubblico e il rafforzamento del legame di appartenenza allo spazio, senza che vi siano rapporti monetari tra loro.
+  metric_114: Numero e percentuale di agenzie municipali con segnaletica urbana intelligente, integrata con piattaforme digitali, codici QR e altri.
+  metric_115: Il Comune, attraverso il suo organo di conservazione, pubblica un database in cui giustifica ed elenca i suoi beni storici, artistici, architettonici e archeologici, nonché il suo patrimonio immateriale?
+  metric_116: Il Comune realizza campagne di comunicazione incentrate sulla difesa del Patrimonio Culturale affinché la Comunità possa conoscere, valorizzare e difendere il proprio patrimonio?
+  metric_117: La città possiede una proposta pianificata che stabilisce linee guida per il restauro e la riqualificazione del patrimonio architettonico, al fine di incentivare nuovi usi per gli edifici antichi?
+  metric_118: La città possiede un programma che stabilisce e divulga, attraverso una campagna di comunicazione, un calendario e un luogo per eventi e celebrazioni culturali, al fine di divulgare il proprio Patrimonio Immateriale?
+  metric_119: Numero e percentuale di dipendenti che lavorano in queste aree (cultura, arte, patrimonio, turismo e tempo libero) che hanno ricevuto qualche tipo di formazione in AMI.
+  metric_120: La città ha pianificato una proposta per l'uso dello spazio per promuovere la cultura in modo creativo e inclusivo.
+  metric_121: Esistono politiche pubbliche per proteggere e promuovere manifestazioni di spiritualità legate agli eroi della città, curando la memoria storica e i luoghi in cui sono cresciuti e nati?
+  metric_122: Esistono politiche del comune per promuovere il rispetto della religione e della diversità religiosa?
+  metric_123: Quanti eventi organizza il comune ogni anno per promuovere il rispetto della religione e della diversità religiosa?
+  metric_124: Esistono politiche comunali per il rispetto degli atei dentro e fuori Internet?
+  metric_125: Esistono leggi che proteggono la pratica ecumenica delle diverse confessioni religiose? Esistono politiche pubbliche che sensibilizzano sull'importanza della valorizzazione della spiritualità per la salute individuale, collettiva e della città?
+  metric_126: La città promuove il dialogo tra persone di diverse religioni in Internet e in ecosistemi presenziali?
+  metric_127: Quante scuole stanno insegnando sulla religione in modo ecumenico?
+  metric_128: Esiste una commissione in città che promuove l'eliminazione della barriera culturale alla comunicazione chiamata religiocentrismo (la mia religione è il centro del mondo e le altre sono inferiori)?
+  metric_129: Quanti spazi ecumenici, fisici e digitali, ha la città?
+  metric_130: Quanti meccanismi, leggi, regolamenti ha la città per combattere l'incitamento all'odio religioso e le notizie false?
+  metric_131: Questi meccanismi, leggi, regolamenti che la città possiede per combattere l'incitamento all'odio e le notizie false di natura religiosa sono messi in pratica?
+  metric_132: Sono permessi simboli di tutte le religioni in spazi pubblici?
+  metric_133: Esistono politiche e misure in vigore in città per preservare e valorizzare la storia dei popoli indigeni?
+  metric_134: La conoscenza religiosa di diverse culture sulla cura e il trattamento di malattie che sono state precedentemente approvate dall'esperienza pratica o dalla scienza è valorizzata e promossa in città?
+  metric_135: Quante cattedre di conoscenza interdisciplinare e di dialogo tra diverse aree della conoscenza religiosa esistono nelle università della città?
+  metric_136: La stampa tradizionale e digitale promuove un dialogo effettivo tra i diversi settori urbani e religiosi?
+  metric_137: Quante campagne effettive esistono in città per combattere le fake news e l'incitamento all'odio religioso?
+  metric_138: Quante applicazioni e piattaforme web esistono in città per combattere le notizie false e l'incitamento all'odio religioso?
+  metric_139: Incentiva la nascita di reti che favoriscono la combinazione di competenza tecnica con competenze etiche e interculturali di diversi settori e attori responsabili della cura delle religioni?
+  metric_140: Quanti eventi vengono realizzati annualmente in città per celebrare la sua diversità culturale ed etnica?
+  metric_141: Quante persone sono formate in un approccio transdisciplinare, etico ed ecumenico dell'AMI per l'assistenza, l'accoglienza, la mediazione e la risoluzione di conflitti religiosi in città?
+  #Indicatore 6 - Istruzione
+  metric_142: Numero e percentuale di materie relative all'approccio dell'AMI e di notizie anti-false incluse nel curriculum di insegnamento degli studenti della città;
+  metric_143: Quante azioni realizzano scuole e università per incentivare gli studenti a utilizzare le biblioteche e a leggere su media fisici e digitali;
+  metric_144: Numero e percentuale di azioni in tutti gli Istituti, Scuole e Facoltà della città che utilizzano i loro spazi per discutere dei media e dell'accesso alle informazioni;
+  metric_145: Numero e percentuale di insegnanti che hanno ricevuto qualche tipo di formazione in AMI e notizie anti-false
+  metric_146: Numero e percentuale di start-up focalizzate sull'istruzione che la città possiede;
+  metric_147: Numero e percentuale di applicazioni in città utilizzate per scopi educativi;
+  metric_148: Numero e percentuale di applicazioni create in città per scopi educativi;
+  metric_149: Numero e percentuale di corsi di istruzione a distanza gratuiti per gli abitanti della città su cultura, arti, progetti socioculturali, gestione di progetti e temi AMI
+  metric_150: Numero e percentuale di istituti, scuole e facoltà che aderiscono alle metriche delle Città MIL e funzionano come Città Universitarie MIL;
+  metric_151: Esistono manuali su come lavorare ed educare bambini e adolescenti lavorando a casa seguendo l'approccio dell'AMI?
+  metric_152: Numero e percentuale di programmi volti alla diffusione della produzione scientifica alla comunità e alla società
+  metric_153: Quanti sistemi informativi che lavorano con dati di studenti e/o materie di tutti i corsi della città sono elaborati con Intelligenza Artificiale con l'obiettivo di migliorare la qualità dell'insegnamento e dei corsi offerti?
+  metric_154: Esistono politiche, strategie e piani educativi per la promozione della salute in città e per promuovere un cambiamento nella cultura della salute della città e come si posizionano nel totale di altre aree di insegnamento?
+  metric_155: Numero e percentuale di

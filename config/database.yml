@@ -13,8 +13,8 @@ development:
   <<: *default
   database: mil_cities_development
   username: postgres
-  password: postgres
-  host: db
+  password: mil_cities_development
+  host: 172.17.0.2
 # host: postgres
 
 # Warning: The database defined as "test" will be erased and
