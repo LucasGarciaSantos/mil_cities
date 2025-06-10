@@ -291,8 +291,10 @@ GEM
     xpath (3.2.0)
       nokogiri (~> 1.8)
     zeitwerk (2.6.16)
+
 PLATFORMS
   x86_64-linux
+
 DEPENDENCIES
   bootsnap
   bootstrap (~> 5.3.3)
@@ -318,7 +320,6 @@ DEPENDENCIES
   turbo-rails
   tzinfo-data
   web-console
-RUBY VERSION
-   ruby 3.2.2p53
+
 BUNDLED WITH
    2.4.19
