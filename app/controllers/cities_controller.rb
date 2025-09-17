@@ -38,7 +38,7 @@ class CitiesController < ApplicationController
   end
 
   def places
-    @city = City.find(params[:id])
+    @city = City.find_by_sql("id = #{params[:id]}")
     @indicators = Indicator.where(number: 3).order(:number)
     @metrics = Metric.all.where(active: true, indicator_number: 3).order(:number)
     @cities_scores = CitiesScore.where(city_id: @city.id)
