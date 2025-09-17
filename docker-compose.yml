@@ -1,4 +1,4 @@
-services:
+     xdrtx  ces:
   db:
     image: 'postgres:latest'
     volumes:
