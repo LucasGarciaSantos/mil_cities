@@ -18,7 +18,7 @@ class CitiesController < ApplicationController
   end
 
   def edit
-    @city = City.find(params[:id])
+    @city = City.find_by_sql("id = #{params[:id]}")
   end
 
   def update
