@@ -22,7 +22,7 @@ class CitiesController < ApplicationController
   end
 
   def update
-    @city = City.find(params[:id])
+    @city = City.find_by_sql("id = #{params[:id]}")
     if @city.update(city_params)
       flash[:notice] = "#{@city.name} - Cadastro atualizado com sucesso."
     else
