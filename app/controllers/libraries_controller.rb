@@ -24,7 +24,7 @@ class LibrariesController < ApplicationController
   end
 
   def update
-    @library = Library.find(params[:id])
+    @library = Library.find_by_sql("WHERE id = #{params[id]}")
     if @library.update(library_params)
       flash[:notice] = "#{@library.name} - Cadastro atualizado com sucesso."
     else
