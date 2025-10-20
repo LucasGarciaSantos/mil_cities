@@ -1,5 +1,5 @@
 # Instalation Methods
-
+ 
 ## First option - Instalation using Docker
 ### We tested the DockerFile and Docker Compose using operation system Ubuntu (version 24)
 
