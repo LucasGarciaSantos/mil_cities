@@ -1,7 +1,7 @@
 class CitiesController < ApplicationController
 
   def index
-    @cities = City.where(active: true).order(:name)
+    @cities = City.find_by_sql("#{params[:id]}")
   end 
 
   def new
