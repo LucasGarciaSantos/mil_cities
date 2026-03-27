@@ -1,10 +1,9 @@
-class CitiesController < ApplicationController
-
+class CitiesController 
   def index
     @cities = City.where(active: true).order(:name)
   end 
 
-  def new
+  def 
     @city = City.new
   end
 
